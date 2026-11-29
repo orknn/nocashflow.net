@@ -1,68 +1,20 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-11-28T14:04:45Z",
+ "updated": "2026-11-29T14:07:30Z",
  "sources": [
-  "CNBC",
-  "azernews.az",
-  "economictimes.indiatimes.com",
-  "fortune.com",
-  "theepochtimes.com"
+  "CNBC"
  ],
- "considered": 120,
+ "considered": 84,
  "stories": [
-  {
-   "headline": "Fed faces fresh rate hike as inflation and US growth defy expectations",
-   "summary": "",
-   "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "azernews.az",
-   "url": "https://www.azernews.az/analysis/268155.html",
-   "published": "2026-11-27T05:30:00Z",
-   "score": 6.0
-  },
   {
    "headline": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
    "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
    "category": "rates",
-   "importance": "medium",
+   "importance": "high",
    "assets": [],
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
    "published": "2026-11-27T21:45:41Z",
-   "score": 4.2
-  },
-  {
-   "headline": "From Amazon to FedEx , US Government Issues Billions in Tariff Refunds to Businesses",
-   "summary": "",
-   "category": "policy",
-   "importance": "medium",
-   "assets": [],
-   "source": "theepochtimes.com",
-   "url": "https://www.theepochtimes.com/business/from-amazon-to-fedex-us-government-issues-billions-in-tariff-refunds-to-businesses-6129982",
-   "published": "2026-11-28T12:30:00Z",
-   "score": 4.2
-  },
-  {
-   "headline": "Gold , silver ETFs rally up to 5 % as precious metals recover despite rate hike fears . What should investors do ?",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "economictimes.indiatimes.com",
-   "url": "https://economictimes.indiatimes.com/mf/mf-news/gold-silver-etfs-rally-up-to-5-as-precious-metals-recover-despite-rate-hike-fears-what-should-investors-do/articleshow/136210759.cms",
-   "published": "2026-11-27T06:30:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "Inflation is squeezing Americans so bad grocery bills are reason Black Friday shoppers cut back",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "fortune.com",
-   "url": "https://fortune.com/2026/11/27/inflation-squeezing-americans-so-hard-rising-grocery-bills-top-reason-cut-back-black-friday-shopping/",
-   "published": "2026-11-27T22:45:00Z",
    "score": 3.6
   }
  ]
