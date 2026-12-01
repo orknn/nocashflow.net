@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-11-30T16:45:10Z",
+  "updated": "2026-12-01T23:39:18Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -11,7 +11,7 @@
     {
       "k": "Next FOMC",
       "v": "Dec 9",
-      "d": "9d",
+      "d": "8d",
       "dir": "neu"
     },
     {
@@ -22,25 +22,25 @@
     },
     {
       "k": "US 10Y",
-      "v": "4.85",
+      "v": "4.93",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "2s10s",
-      "v": "+25",
+      "v": "+19",
       "d": "steepening",
       "dir": "up"
     },
     {
       "k": "DXY",
-      "v": "104.52",
+      "v": "104.73",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "F&amp;G",
-      "v": "19",
+      "v": "12",
       "d": "Extreme Fear",
       "dir": "down"
     }
@@ -62,9 +62,9 @@
       "dir": "neu"
     },
     {
-      "v": "2.14%",
-      "sub": "→ +0bp",
-      "dir": "neu"
+      "v": "2.13%",
+      "sub": "▼ -1bp",
+      "dir": "down"
     }
   ],
   "fed": {
@@ -97,7 +97,7 @@
         "dir": "down"
       },
       {
-        "v": "$350M",
+        "v": "$570M",
         "sub": "▼ draining",
         "dir": "down"
       },
@@ -151,7 +151,7 @@
         "dir": "up"
       },
       {
-        "v": "$281B",
+        "v": "$282B",
         "sub": "USDC $69B",
         "dir": "up"
       }
@@ -183,51 +183,51 @@
     "curve": [
       {
         "tenor": "1M",
-        "y": 4.27
+        "y": 4.28
       },
       {
         "tenor": "3M",
-        "y": 4.34
+        "y": 4.32
       },
       {
         "tenor": "6M",
-        "y": 4.44
+        "y": 4.5
       },
       {
         "tenor": "2Y",
-        "y": 4.61
+        "y": 4.74
       },
       {
         "tenor": "5Y",
-        "y": 4.65
+        "y": 4.76
       },
       {
         "tenor": "10Y",
-        "y": 4.85
+        "y": 4.93
       },
       {
         "tenor": "30Y",
-        "y": 5.24
+        "y": 5.31
       }
     ],
     "stats": [
       {
-        "v": "4.61",
+        "v": "4.74",
         "sub": "+0.8%",
         "dir": "neu"
       },
       {
-        "v": "4.85",
+        "v": "4.93",
         "sub": "+1.3%",
         "dir": "neu"
       },
       {
-        "v": "+25bp",
+        "v": "+19bp",
         "sub": "steepening",
         "dir": "up"
       },
       {
-        "v": "368bp",
+        "v": "360bp",
         "sub": "→ calm",
         "dir": "neu"
       }

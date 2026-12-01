@@ -1,13 +1,10 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-11-30T16:48:41Z",
+ "updated": "2026-12-01T23:43:15Z",
  "sources": [
-  "CNBC",
-  "bramptonguardian.com",
-  "fox6now.com",
-  "manilatimes.net"
+  "CNBC"
  ],
- "considered": 118,
+ "considered": 84,
  "stories": [
   {
    "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
@@ -18,7 +15,18 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
    "published": "2026-11-30T06:43:14Z",
-   "score": 8.8
+   "score": 7.6
+  },
+  {
+   "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "published": "2026-12-01T11:23:18Z",
+   "score": 7.2
   },
   {
    "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
@@ -29,40 +37,18 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
    "published": "2026-11-30T11:06:32Z",
-   "score": 7.8
+   "score": 6.6
   },
   {
-   "headline": "Midwest economy stagnant ahead of possible December Fed rate hike",
-   "summary": "",
-   "category": "rates",
-   "importance": "low",
+   "headline": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+   "category": "markets",
+   "importance": "medium",
    "assets": [],
-   "source": "fox6now.com",
-   "url": "https://www.fox6now.com/news/midwest-economy-stagnant-ahead-possible-december-fed-rate-hike",
-   "published": "2026-11-29T04:15:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "Bank of Canada rate hike December 2026 : Mortgage impact",
-   "summary": "",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "bramptonguardian.com",
-   "url": "https://www.bramptonguardian.com/news/bank-canada-rate-hike-ontario/article_a9e32190-8634-5a51-a51a-5c1deac5f29d.html",
-   "published": "2026-11-29T16:15:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "After ending week up , PSEi faces inflation , US jobs data",
-   "summary": "",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "manilatimes.net",
-   "url": "https://www.manilatimes.net/2026/11/30/business/after-ending-week-up-psei-faces-inflation-us-jobs-data/2479697",
-   "published": "2026-11-30T02:30:00Z",
-   "score": 3.6
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "published": "2026-12-01T19:57:38Z",
+   "score": 4.8
   }
  ]
 }
