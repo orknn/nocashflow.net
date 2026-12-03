@@ -1,22 +1,11 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-01T23:43:15Z",
+ "updated": "2026-12-03T04:51:34Z",
  "sources": [
   "CNBC"
  ],
  "considered": 84,
  "stories": [
-  {
-   "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-   "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "published": "2026-11-30T06:43:14Z",
-   "score": 7.6
-  },
   {
    "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
    "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
@@ -26,29 +15,51 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
    "published": "2026-12-01T11:23:18Z",
-   "score": 7.2
+   "score": 6.6
   },
   {
-   "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
-   "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
-   "category": "rates",
-   "importance": "high",
+   "headline": "Private companies added 76,000 jobs in November, close to expectations",
+   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+   "category": "markets",
+   "importance": "medium",
    "assets": [],
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-   "published": "2026-11-30T11:06:32Z",
-   "score": 6.6
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "published": "2026-12-02T15:25:52Z",
+   "score": 4.2
+  },
+  {
+   "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+   "category": "rates",
+   "importance": "medium",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "published": "2026-12-02T08:28:24Z",
+   "score": 4.2
+  },
+  {
+   "headline": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+   "category": "technology",
+   "importance": "low",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "published": "2026-12-03T02:44:30Z",
+   "score": 3.8
   },
   {
    "headline": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
    "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
    "category": "markets",
-   "importance": "medium",
+   "importance": "low",
    "assets": [],
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
    "published": "2026-12-01T19:57:38Z",
-   "score": 4.8
+   "score": 3.6
   }
  ]
 }
