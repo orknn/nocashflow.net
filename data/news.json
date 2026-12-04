@@ -1,21 +1,56 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-03T04:51:34Z",
+ "updated": "2026-12-04T05:54:54Z",
  "sources": [
-  "CNBC"
+  "CNBC",
+  "EIA",
+  "nbcnews.com"
  ],
- "considered": 84,
+ "considered": 110,
  "stories": [
   {
-   "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
-   "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+   "headline": "Solid jobs report could clinch Fed interest rate hike",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "nbcnews.com",
+   "url": "https://www.nbcnews.com/business/economy/november-jobs-report-preview-rcna612640",
+   "published": "2026-12-04T01:30:00Z",
+   "score": 5.2
+  },
+  {
+   "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
    "category": "rates",
    "importance": "high",
    "assets": [],
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "published": "2026-12-01T11:23:18Z",
-   "score": 6.6
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "published": "2026-12-04T05:34:09Z",
+   "score": 4.8
+  },
+  {
+   "headline": "The big November jobs report will be released Friday. Here's what to expect",
+   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+   "category": "markets",
+   "importance": "high",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "published": "2026-12-03T21:28:10Z",
+   "score": 4.8
+  },
+  {
+   "headline": "Natural gas generation set summer record as renewables gained market share",
+   "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the…",
+   "category": "energy",
+   "importance": "medium",
+   "assets": [],
+   "source": "EIA",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+   "published": "2026-12-03T09:00:00-05:00",
+   "score": 3.6
   },
   {
    "headline": "Private companies added 76,000 jobs in November, close to expectations",
@@ -26,39 +61,6 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
    "published": "2026-12-02T15:25:52Z",
-   "score": 4.2
-  },
-  {
-   "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "published": "2026-12-02T08:28:24Z",
-   "score": 4.2
-  },
-  {
-   "headline": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-   "category": "technology",
-   "importance": "low",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "published": "2026-12-03T02:44:30Z",
-   "score": 3.8
-  },
-  {
-   "headline": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-   "category": "markets",
-   "importance": "low",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "published": "2026-12-01T19:57:38Z",
    "score": 3.6
   }
  ]
