@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-12-04T05:51:12Z",
+  "updated": "2026-12-05T14:09:09Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -11,7 +11,7 @@
     {
       "k": "Next FOMC",
       "v": "Dec 9",
-      "d": "5d",
+      "d": "4d",
       "dir": "neu"
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "k": "US 10Y",
-      "v": "5.07",
+      "v": "5.08",
       "d": "",
       "dir": "neu"
     },
@@ -34,13 +34,13 @@
     },
     {
       "k": "DXY",
-      "v": "105.12",
+      "v": "104.90",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "F&amp;G",
-      "v": "6",
+      "v": "9",
       "d": "Extreme Fear",
       "dir": "down"
     }
@@ -62,8 +62,8 @@
       "dir": "neu"
     },
     {
-      "v": "2.11%",
-      "sub": "▼ -2bp",
+      "v": "2.10%",
+      "sub": "▼ -1bp",
       "dir": "down"
     }
   ],
@@ -97,7 +97,7 @@
         "dir": "down"
       },
       {
-        "v": "$940M",
+        "v": "$504M",
         "sub": "▼ draining",
         "dir": "down"
       },
@@ -151,8 +151,8 @@
         "dir": "up"
       },
       {
-        "v": "$280B",
-        "sub": "USDC $68B",
+        "v": "$279B",
+        "sub": "USDC $69B",
         "dir": "up"
       }
     ]
@@ -164,7 +164,7 @@
       "dir": "up"
     },
     {
-      "v": "+165K",
+      "v": "-6K",
       "sub": "→ MoM",
       "dir": "neu"
     },
@@ -187,7 +187,7 @@
       },
       {
         "tenor": "3M",
-        "y": 4.33
+        "y": 4.34
       },
       {
         "tenor": "6M",
@@ -199,11 +199,11 @@
       },
       {
         "tenor": "5Y",
-        "y": 4.91
+        "y": 4.92
       },
       {
         "tenor": "10Y",
-        "y": 5.07
+        "y": 5.08
       },
       {
         "tenor": "30Y",
@@ -217,7 +217,7 @@
         "dir": "neu"
       },
       {
-        "v": "5.07",
+        "v": "5.08",
         "sub": "+1.3%",
         "dir": "neu"
       },

@@ -1,67 +1,68 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-04T05:54:54Z",
+ "updated": "2026-12-05T14:13:16Z",
  "sources": [
   "CNBC",
-  "EIA",
+  "finanzen.ch",
+  "jagranjosh.com",
   "nbcnews.com"
  ],
- "considered": 110,
+ "considered": 109,
  "stories": [
   {
-   "headline": "Solid jobs report could clinch Fed interest rate hike",
+   "headline": "India Central Bank Surprises With 50 Bps Rate Hike As Inflation Strengthens",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
+   "source": "finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/zinsen/india-central-bank-surprises-with-50-bps-rate-hike-as-inflation-strengthens-1036823829",
+   "published": "2026-12-04T06:30:00Z",
+   "score": 6.0
+  },
+  {
+   "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+   "category": "rates",
+   "importance": "medium",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "published": "2026-12-04T13:57:27Z",
+   "score": 4.6
+  },
+  {
+   "headline": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
+   "summary": "",
+   "category": "rates",
+   "importance": "medium",
+   "assets": [],
+   "source": "jagranjosh.com",
+   "url": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-live-updates-repo-rate-decision-inflation-outlook-gdp-forecast-and-key-announcements-by-governor-sanjay-malhotra-1820014439-1",
+   "published": "2026-12-04T06:30:00Z",
+   "score": 4.0
+  },
+  {
+   "headline": "Solid jobs report could clinch Fed interest rate hike",
+   "summary": "",
+   "category": "rates",
+   "importance": "medium",
+   "assets": [],
    "source": "nbcnews.com",
    "url": "https://www.nbcnews.com/business/economy/november-jobs-report-preview-rcna612640",
    "published": "2026-12-04T01:30:00Z",
-   "score": 5.2
+   "score": 4.0
   },
   {
-   "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "headline": "RBI Repo Rate Hike 2026 : RBI Raises Interest Rate by 50 Basis Points to 6 %; Check Key Details and How It Will Affect You",
+   "summary": "",
    "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "published": "2026-12-04T05:34:09Z",
-   "score": 4.8
-  },
-  {
-   "headline": "The big November jobs report will be released Friday. Here's what to expect",
-   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-   "category": "markets",
-   "importance": "high",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "published": "2026-12-03T21:28:10Z",
-   "score": 4.8
-  },
-  {
-   "headline": "Natural gas generation set summer record as renewables gained market share",
-   "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the…",
-   "category": "energy",
    "importance": "medium",
    "assets": [],
-   "source": "EIA",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-   "published": "2026-12-03T09:00:00-05:00",
-   "score": 3.6
-  },
-  {
-   "headline": "Private companies added 76,000 jobs in November, close to expectations",
-   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-   "category": "markets",
-   "importance": "medium",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "published": "2026-12-02T15:25:52Z",
-   "score": 3.6
+   "source": "jagranjosh.com",
+   "url": "https://www.jagranjosh.com/general-knowledge/rbi-repo-rate-hike-2026-rbi-raises-interest-rate-by-50-basis-points-to-6-check-key-details-and-how-it-will-affect-you-1820014444-1",
+   "published": "2026-12-04T06:30:00Z",
+   "score": 4.0
   }
  ]
 }
