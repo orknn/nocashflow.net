@@ -1,7 +1,71 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-07T16:53:02Z",
- "sources": [],
- "considered": 83,
- "stories": []
+ "updated": "2026-12-08T16:33:36Z",
+ "sources": [
+  "CNBC",
+  "EIA",
+  "SEC",
+  "livemint.com",
+  "seekingalpha.com"
+ ],
+ "considered": 121,
+ "stories": [
+  {
+   "headline": "AM Markets Need to Know : Trump demands Fed rate cuts , Blue Origin raises $10B , and more",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "seekingalpha.com",
+   "url": "https://seekingalpha.com/news/4679883-am-markets-need-to-know-trump-demands-fed-rate-cuts-blue-origin-raises-10b-and-more",
+   "published": "2026-12-07T11:45:00Z",
+   "score": 5.0
+  },
+  {
+   "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "published": "2026-12-08T14:32:57Z",
+   "score": 4.8
+  },
+  {
+   "headline": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+   "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via…",
+   "category": "energy",
+   "importance": "medium",
+   "assets": [],
+   "source": "EIA",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "published": "2026-12-08T09:00:00-05:00",
+   "score": 4.2
+  },
+  {
+   "headline": "What does a 50 bps rate hike mean for your home loan ?",
+   "summary": "",
+   "category": "rates",
+   "importance": "medium",
+   "assets": [],
+   "source": "livemint.com",
+   "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-home-loan-emi-interest-cost-impact-11796620706031.html",
+   "published": "2026-12-07T11:45:00Z",
+   "score": 4.0
+  },
+  {
+   "headline": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract…",
+   "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from…",
+   "category": "fx",
+   "importance": "medium",
+   "assets": [
+    "DXY"
+   ],
+   "source": "SEC",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "published": "2026-12-07T12:09:00-05:00",
+   "score": 3.3
+  }
+ ]
 }

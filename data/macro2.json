@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-12-07T16:48:51Z",
+  "updated": "2026-12-08T16:29:25Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -11,7 +11,7 @@
     {
       "k": "Next FOMC",
       "v": "Dec 9",
-      "d": "2d",
+      "d": "1d",
       "dir": "neu"
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "k": "US 10Y",
-      "v": "5.08",
+      "v": "5.01",
       "d": "",
       "dir": "neu"
     },
@@ -34,13 +34,13 @@
     },
     {
       "k": "DXY",
-      "v": "104.66",
+      "v": "104.67",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "F&amp;G",
-      "v": "6",
+      "v": "7",
       "d": "Extreme Fear",
       "dir": "down"
     }
@@ -62,9 +62,9 @@
       "dir": "neu"
     },
     {
-      "v": "2.10%",
-      "sub": "→ +0bp",
-      "dir": "neu"
+      "v": "2.13%",
+      "sub": "▲ +3bp",
+      "dir": "up"
     }
   ],
   "fed": {
@@ -97,7 +97,7 @@
         "dir": "down"
       },
       {
-        "v": "$504M",
+        "v": "$686M",
         "sub": "▼ draining",
         "dir": "down"
       },
@@ -151,8 +151,8 @@
         "dir": "up"
       },
       {
-        "v": "$281B",
-        "sub": "USDC $69B",
+        "v": "$282B",
+        "sub": "USDC $70B",
         "dir": "up"
       }
     ]
@@ -183,7 +183,7 @@
     "curve": [
       {
         "tenor": "1M",
-        "y": 4.29
+        "y": 4.28
       },
       {
         "tenor": "3M",
@@ -191,33 +191,33 @@
       },
       {
         "tenor": "6M",
-        "y": 4.52
+        "y": 4.51
       },
       {
         "tenor": "2Y",
-        "y": 4.86
+        "y": 4.79
       },
       {
         "tenor": "5Y",
-        "y": 4.92
+        "y": 4.85
       },
       {
         "tenor": "10Y",
-        "y": 5.08
+        "y": 5.01
       },
       {
         "tenor": "30Y",
-        "y": 5.42
+        "y": 5.37
       }
     ],
     "stats": [
       {
-        "v": "4.86",
+        "v": "4.79",
         "sub": "+0.8%",
         "dir": "neu"
       },
       {
-        "v": "5.08",
+        "v": "5.01",
         "sub": "+1.3%",
         "dir": "neu"
       },

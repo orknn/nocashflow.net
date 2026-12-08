@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-07T16:46:54Z",
+  "asof": "2026-12-08T16:27:33Z",
   "events": [
     {
       "dt_utc": "2026-12-07 13:30:00",
@@ -9,6 +9,18 @@
       "event": "ECB President-Designate Hernandez de Cos Speaks",
       "country": "EU",
       "impact": "high",
+      "prev": "—",
+      "est": "—",
+      "act": "—"
+    },
+    {
+      "dt_utc": "2026-12-08 14:30:00",
+      "cet_date": "2026-12-08",
+      "wd": 1,
+      "time": "15:30",
+      "event": "Treasury Sec Bessent Speaks",
+      "country": "US",
+      "impact": "medium",
       "prev": "—",
       "est": "—",
       "act": "—"
