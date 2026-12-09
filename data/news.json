@@ -1,71 +1,69 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-08T16:33:36Z",
+ "updated": "2026-12-09T18:51:26Z",
  "sources": [
   "CNBC",
-  "EIA",
-  "SEC",
-  "livemint.com",
-  "seekingalpha.com"
+  "abccolumbia.com",
+  "econotimes.com",
+  "moneycontrol.com",
+  "thehindubusinessline.com"
  ],
- "considered": 121,
+ "considered": 115,
  "stories": [
   {
-   "headline": "AM Markets Need to Know : Trump demands Fed rate cuts , Blue Origin raises $10B , and more",
+   "headline": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "seekingalpha.com",
-   "url": "https://seekingalpha.com/news/4679883-am-markets-need-to-know-trump-demands-fed-rate-cuts-blue-origin-raises-10b-and-more",
-   "published": "2026-12-07T11:45:00Z",
-   "score": 5.0
+   "source": "abccolumbia.com",
+   "url": "https://www.abccolumbia.com/2026/12/08/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent/",
+   "published": "2026-12-08T17:15:00Z",
+   "score": 6.0
   },
   {
-   "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "headline": "Trump demands rate cut in reported email appeal to Fed governors",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "thehindubusinessline.com",
+   "url": "https://www.thehindubusinessline.com/news/world/trump-demands-rate-cut-in-reported-email-appeal-to-fed-governors/article71794160.ece",
+   "published": "2026-12-09T06:30:00Z",
+   "score": 5.6
+  },
+  {
+   "headline": "RBNZ Signals More Rate Hikes as OCR Forecast Rises to 3 . 50 %",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "econotimes.com",
+   "url": "https://econotimes.com/RBNZ-Signals-More-Rate-Hikes-as-OCR-Forecast-Rises-to-3-50-1784815",
+   "published": "2026-12-09T06:30:00Z",
+   "score": 5.6
+  },
+  {
+   "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
    "category": "rates",
    "importance": "high",
    "assets": [],
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "published": "2026-12-08T14:32:57Z",
-   "score": 4.8
+   "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "published": "2026-12-09T03:15:59Z",
+   "score": 5.2
   },
   {
-   "headline": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-   "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via…",
-   "category": "energy",
-   "importance": "medium",
-   "assets": [],
-   "source": "EIA",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-   "published": "2026-12-08T09:00:00-05:00",
-   "score": 4.2
-  },
-  {
-   "headline": "What does a 50 bps rate hike mean for your home loan ?",
+   "headline": "ADB raises India FY26 GDP growth forecast to 7 . 1 %, flags AI slowdown and rising inflation risks",
    "summary": "",
    "category": "rates",
    "importance": "medium",
    "assets": [],
-   "source": "livemint.com",
-   "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-home-loan-emi-interest-cost-impact-11796620706031.html",
-   "published": "2026-12-07T11:45:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract…",
-   "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from…",
-   "category": "fx",
-   "importance": "medium",
-   "assets": [
-    "DXY"
-   ],
-   "source": "SEC",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-   "published": "2026-12-07T12:09:00-05:00",
-   "score": 3.3
+   "source": "moneycontrol.com",
+   "url": "https://www.moneycontrol.com/news/business/adb-raises-india-s-fy26-gdp-growth-forecast-to-7-1-flags-ai-slowdown-and-rising-inflation-risks-14099547.html",
+   "published": "2026-12-09T06:30:00Z",
+   "score": 4.6
   }
  ]
 }
