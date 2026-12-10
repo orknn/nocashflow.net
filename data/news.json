@@ -1,68 +1,65 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-09T18:51:26Z",
+ "updated": "2026-12-10T20:47:48Z",
  "sources": [
   "CNBC",
-  "abccolumbia.com",
-  "econotimes.com",
-  "moneycontrol.com",
-  "thehindubusinessline.com"
+  "Federal Reserve"
  ],
- "considered": 115,
+ "considered": 108,
  "stories": [
   {
-   "headline": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-   "summary": "",
+   "headline": "Federal Reserve issues FOMC statement",
+   "summary": "Federal Reserve issues FOMC statement",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "abccolumbia.com",
-   "url": "https://www.abccolumbia.com/2026/12/08/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent/",
-   "published": "2026-12-08T17:15:00Z",
+   "source": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "published": "2026-12-09T19:00:00Z",
    "score": 6.0
   },
   {
-   "headline": "Trump demands rate cut in reported email appeal to Fed governors",
-   "summary": "",
+   "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "thehindubusinessline.com",
-   "url": "https://www.thehindubusinessline.com/news/world/trump-demands-rate-cut-in-reported-email-appeal-to-fed-governors/article71794160.ece",
-   "published": "2026-12-09T06:30:00Z",
-   "score": 5.6
+   "source": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "published": "2026-12-09T19:00:00Z",
+   "score": 6.0
   },
   {
-   "headline": "RBNZ Signals More Rate Hikes as OCR Forecast Rises to 3 . 50 %",
-   "summary": "",
+   "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "econotimes.com",
-   "url": "https://econotimes.com/RBNZ-Signals-More-Rate-Hikes-as-OCR-Forecast-Rises-to-3-50-1784815",
-   "published": "2026-12-09T06:30:00Z",
-   "score": 5.6
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "published": "2026-12-10T16:34:49Z",
+   "score": 5.8
+  },
+  {
+   "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+   "category": "technology",
+   "importance": "medium",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "published": "2026-12-10T16:51:27Z",
+   "score": 4.8
   },
   {
    "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
    "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
    "category": "rates",
-   "importance": "high",
+   "importance": "medium",
    "assets": [],
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
    "published": "2026-12-09T03:15:59Z",
-   "score": 5.2
-  },
-  {
-   "headline": "ADB raises India FY26 GDP growth forecast to 7 . 1 %, flags AI slowdown and rising inflation risks",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "moneycontrol.com",
-   "url": "https://www.moneycontrol.com/news/business/adb-raises-india-s-fy26-gdp-growth-forecast-to-7-1-flags-ai-slowdown-and-rising-inflation-risks-14099547.html",
-   "published": "2026-12-09T06:30:00Z",
    "score": 4.6
   }
  ]
