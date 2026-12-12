@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-12-11T21:51:25Z",
+  "updated": "2026-12-12T20:33:36Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -11,7 +11,7 @@
     {
       "k": "Next FOMC",
       "v": "Jan 27",
-      "d": "47d",
+      "d": "46d",
       "dir": "neu"
     },
     {
@@ -28,19 +28,19 @@
     },
     {
       "k": "2s10s",
-      "v": "+15",
+      "v": "+14",
       "d": "steepening",
       "dir": "up"
     },
     {
       "k": "DXY",
-      "v": "105.49",
+      "v": "105.51",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "F&amp;G",
-      "v": "5",
+      "v": "7",
       "d": "Extreme Fear",
       "dir": "down"
     }
@@ -62,9 +62,9 @@
       "dir": "neu"
     },
     {
-      "v": "2.12%",
-      "sub": "▲ +4bp",
-      "dir": "up"
+      "v": "2.09%",
+      "sub": "▼ -3bp",
+      "dir": "down"
     }
   ],
   "fed": {
@@ -151,7 +151,7 @@
         "dir": "up"
       },
       {
-        "v": "$282B",
+        "v": "$283B",
         "sub": "USDC $70B",
         "dir": "up"
       }
@@ -222,7 +222,7 @@
         "dir": "neu"
       },
       {
-        "v": "+15bp",
+        "v": "+14bp",
         "sub": "steepening",
         "dir": "up"
       },

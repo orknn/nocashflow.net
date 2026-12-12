@@ -1,14 +1,10 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-11T21:55:22Z",
+ "updated": "2026-12-12T20:37:32Z",
  "sources": [
-  "CNBC",
-  "aol.com",
-  "asia.nikkei.com",
-  "commercialobserver.com",
-  "rawstory.com"
+  "CNBC"
  ],
- "considered": 110,
+ "considered": 82,
  "stories": [
   {
    "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -19,53 +15,7 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
    "published": "2026-12-10T22:57:36Z",
-   "score": 5.2
-  },
-  {
-   "headline": "Yen hits 4 - month low against dollar after Fed rate hike",
-   "summary": "",
-   "category": "rates",
-   "importance": "high",
-   "assets": [
-    "DXY"
-   ],
-   "source": "asia.nikkei.com",
-   "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
-   "published": "2026-12-09T23:45:00Z",
-   "score": 4.5
-  },
-  {
-   "headline": "What the Fed interest rate hike really means for Black households",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "aol.com",
-   "url": "https://www.aol.com/articles/fed-interest-rate-hike-really-222717000.html",
-   "published": "2026-12-09T23:45:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "Insiders fret Trump repeating adversarial mistakes with Fed chief after rate hike",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "rawstory.com",
-   "url": "https://www.rawstory.com/trump-federal-reserve-2678676659/",
-   "published": "2026-12-09T23:45:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "Fed Ends 2026 With Rate Hike and Signals Two More Increases for 2027",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "commercialobserver.com",
-   "url": "https://commercialobserver.com/2026/12/fed-interest-rate-hike-kevin-warsh-trump/",
-   "published": "2026-12-09T23:45:00Z",
-   "score": 4.0
+   "score": 4.6
   }
  ]
 }
