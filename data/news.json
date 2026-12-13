@@ -1,21 +1,21 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-12T20:37:32Z",
+ "updated": "2026-12-13T19:53:26Z",
  "sources": [
-  "CNBC"
+  "thehindu.com"
  ],
- "considered": 82,
+ "considered": 119,
  "stories": [
   {
-   "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "headline": "In Bihar , everyone feels the pinch of inflation",
+   "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "published": "2026-12-10T22:57:36Z",
-   "score": 4.6
+   "source": "thehindu.com",
+   "url": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
+   "published": "2026-12-12T01:30:00Z",
+   "score": 3.0
   }
  ]
 }

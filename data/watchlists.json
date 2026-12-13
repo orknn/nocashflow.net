@@ -1,6 +1,6 @@
 {
   "_note": "Curated watchlists. Quotes: Nasdaq historical (last close, daily). Movers are ranked over this list universe only — not the whole market.",
-  "updated": "2026-12-12T20:36:23Z",
+  "updated": "2026-12-13T19:52:56Z",
   "lists": [
     {
       "key": "main",
@@ -536,7 +536,7 @@
       "day_lo": 225.43,
       "day_hi": 239.0,
       "w52_lo": 225.43,
-      "w52_hi": 380.78,
+      "w52_hi": 378.5,
       "asof": "2026-12-11",
       "spark30": [
         262.38,
@@ -584,7 +584,7 @@
       "day_lo": 97.05,
       "day_hi": 100.44,
       "w52_lo": 90.32,
-      "w52_hi": 278.2,
+      "w52_hi": 268.58,
       "asof": "2026-12-11",
       "spark30": [
         143.54,
@@ -1592,7 +1592,7 @@
       "day_lo": 75.47,
       "day_hi": 79.26,
       "w52_lo": 75.47,
-      "w52_hi": 174.93,
+      "w52_hi": 161.93,
       "asof": "2026-12-11",
       "spark30": [
         105.12,
