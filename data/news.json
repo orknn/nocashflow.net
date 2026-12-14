@@ -1,21 +1,21 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-13T19:53:26Z",
+ "updated": "2026-12-14T22:18:29Z",
  "sources": [
-  "thehindu.com"
+  "CNBC"
  ],
- "considered": 119,
+ "considered": 82,
  "stories": [
   {
-   "headline": "In Bihar , everyone feels the pinch of inflation",
-   "summary": "",
+   "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "thehindu.com",
-   "url": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
-   "published": "2026-12-12T01:30:00Z",
-   "score": 3.0
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "published": "2026-12-14T11:07:32Z",
+   "score": 8.8
   }
  ]
 }

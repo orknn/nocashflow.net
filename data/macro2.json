@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-12-13T19:50:12Z",
+  "updated": "2026-12-14T22:14:20Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -11,7 +11,7 @@
     {
       "k": "Next FOMC",
       "v": "Jan 27",
-      "d": "45d",
+      "d": "44d",
       "dir": "neu"
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "k": "US 10Y",
-      "v": "4.93",
+      "v": "4.88",
       "d": "",
       "dir": "neu"
     },
@@ -34,13 +34,13 @@
     },
     {
       "k": "DXY",
-      "v": "105.51",
+      "v": "105.91",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "F&amp;G",
-      "v": "7",
+      "v": "6",
       "d": "Extreme Fear",
       "dir": "down"
     }
@@ -97,7 +97,7 @@
         "dir": "down"
       },
       {
-        "v": "$376M",
+        "v": "$329M",
         "sub": "▼ draining",
         "dir": "down"
       },
@@ -151,7 +151,7 @@
         "dir": "up"
       },
       {
-        "v": "$283B",
+        "v": "$282B",
         "sub": "USDC $70B",
         "dir": "up"
       }
@@ -187,37 +187,37 @@
       },
       {
         "tenor": "3M",
-        "y": 4.36
+        "y": 4.37
       },
       {
         "tenor": "6M",
-        "y": 4.54
+        "y": 4.55
       },
       {
         "tenor": "2Y",
-        "y": 4.78
+        "y": 4.74
       },
       {
         "tenor": "5Y",
-        "y": 4.78
+        "y": 4.73
       },
       {
         "tenor": "10Y",
-        "y": 4.93
+        "y": 4.88
       },
       {
         "tenor": "30Y",
-        "y": 5.3
+        "y": 5.26
       }
     ],
     "stats": [
       {
-        "v": "4.78",
+        "v": "4.74",
         "sub": "+0.8%",
         "dir": "neu"
       },
       {
-        "v": "4.93",
+        "v": "4.88",
         "sub": "+1.3%",
         "dir": "neu"
       },
@@ -227,7 +227,7 @@
         "dir": "up"
       },
       {
-        "v": "376bp",
+        "v": "380bp",
         "sub": "→ calm",
         "dir": "neu"
       }
