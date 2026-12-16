@@ -1,6 +1,6 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-14T22:18:29Z",
+ "updated": "2026-12-16T01:04:38Z",
  "sources": [
   "CNBC"
  ],
@@ -15,7 +15,18 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
    "published": "2026-12-14T11:07:32Z",
-   "score": 8.8
+   "score": 7.6
+  },
+  {
+   "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+   "category": "rates",
+   "importance": "medium",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "published": "2026-12-15T15:45:12Z",
+   "score": 4.8
   }
  ]
 }
