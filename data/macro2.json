@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-12-16T15:56:03Z",
+  "updated": "2026-12-17T11:37:16Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -11,7 +11,7 @@
     {
       "k": "Next FOMC",
       "v": "Jan 27",
-      "d": "42d",
+      "d": "41d",
       "dir": "neu"
     },
     {
@@ -22,25 +22,25 @@
     },
     {
       "k": "US 10Y",
-      "v": "4.86",
+      "v": "4.84",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "2s10s",
-      "v": "+17",
+      "v": "+19",
       "d": "steepening",
       "dir": "up"
     },
     {
       "k": "DXY",
-      "v": "106.39",
+      "v": "106.26",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "F&amp;G",
-      "v": "6",
+      "v": "8",
       "d": "Extreme Fear",
       "dir": "down"
     }
@@ -97,7 +97,7 @@
         "dir": "down"
       },
       {
-        "v": "$332M",
+        "v": "$10B",
         "sub": "▼ draining",
         "dir": "down"
       },
@@ -151,7 +151,7 @@
         "dir": "up"
       },
       {
-        "v": "$283B",
+        "v": "$282B",
         "sub": "USDC $69B",
         "dir": "up"
       }
@@ -183,7 +183,7 @@
     "curve": [
       {
         "tenor": "1M",
-        "y": 4.29
+        "y": 4.3
       },
       {
         "tenor": "3M",
@@ -195,15 +195,15 @@
       },
       {
         "tenor": "2Y",
-        "y": 4.72
+        "y": 4.67
       },
       {
         "tenor": "5Y",
-        "y": 4.7
+        "y": 4.66
       },
       {
         "tenor": "10Y",
-        "y": 4.86
+        "y": 4.84
       },
       {
         "tenor": "30Y",
@@ -212,17 +212,17 @@
     ],
     "stats": [
       {
-        "v": "4.72",
+        "v": "4.67",
         "sub": "+0.8%",
         "dir": "neu"
       },
       {
-        "v": "4.86",
+        "v": "4.84",
         "sub": "+1.3%",
         "dir": "neu"
       },
       {
-        "v": "+17bp",
+        "v": "+19bp",
         "sub": "steepening",
         "dir": "up"
       },

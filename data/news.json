@@ -1,16 +1,27 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-16T16:02:28Z",
+ "updated": "2026-12-17T11:48:48Z",
  "sources": [
   "CNBC"
  ],
  "considered": 82,
  "stories": [
   {
+   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "published": "2026-12-17T00:01:01Z",
+   "score": 5.8
+  },
+  {
    "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
    "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
    "category": "rates",
-   "importance": "high",
+   "importance": "medium",
    "assets": [],
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
