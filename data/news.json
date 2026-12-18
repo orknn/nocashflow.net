@@ -1,32 +1,69 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-17T11:48:48Z",
+ "updated": "2026-12-18T11:39:09Z",
  "sources": [
-  "CNBC"
+  "CNBC",
+  "Federal Reserve",
+  "fool.com"
  ],
- "considered": 82,
+ "considered": 111,
  "stories": [
   {
-   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
    "category": "rates",
    "importance": "high",
    "assets": [],
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "published": "2026-12-17T00:01:01Z",
-   "score": 5.8
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "published": "2026-12-17T15:09:51Z",
+   "score": 8.2
   },
   {
-   "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+   "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
    "category": "rates",
-   "importance": "medium",
+   "importance": "low",
    "assets": [],
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "published": "2026-12-15T15:45:12Z",
-   "score": 3.6
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "published": "2026-12-18T03:58:03Z",
+   "score": 4.8
+  },
+  {
+   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "category": "rates",
+   "importance": "low",
+   "assets": [],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "published": "2026-12-17T00:01:01Z",
+   "score": 4.6
+  },
+  {
+   "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the…",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "category": "rates",
+   "importance": "low",
+   "assets": [
+    "DXY"
+   ],
+   "source": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "published": "2026-12-17T20:30:00Z",
+   "score": 4.1
+  },
+  {
+   "headline": "Is a Recession Coming in 2027 ? 3 Recession - Resistant Consumer Stocks to Own Either Way .",
+   "summary": "",
+   "category": "equities",
+   "importance": "low",
+   "assets": [],
+   "source": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
+   "published": "2026-12-17T10:00:00Z",
+   "score": 4.0
   }
  ]
 }
