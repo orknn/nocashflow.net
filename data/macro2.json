@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-12-18T11:16:12Z",
+  "updated": "2026-12-19T10:46:59Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -141,17 +141,17 @@
     "y_max": 6.1,
     "stats": [
       {
-        "v": "$23.5T",
-        "sub": "▲ +5.9% YoY",
-        "dir": "up"
+        "v": "",
+        "sub": "",
+        "dir": "neu"
       },
       {
-        "v": "$5.89T",
-        "sub": "▲ +0.5% 3m",
-        "dir": "up"
+        "v": "",
+        "sub": "",
+        "dir": "neu"
       },
       {
-        "v": "$282B",
+        "v": "$281B",
         "sub": "USDC $69B",
         "dir": "up"
       }

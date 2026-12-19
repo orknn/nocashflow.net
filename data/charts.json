@@ -1,6 +1,6 @@
 {
   "_note": "Main-chart series. Equity/ETF: Nasdaq historical daily closes. Bitcoin: Kraken XBT/USD. Index instruments are ETF proxies, labelled as such — no synthetic index level.",
-  "updated": "2026-12-18T11:38:12Z",
+  "updated": "2026-12-19T11:08:53Z",
   "instruments": [
     {
       "key": "spx",
@@ -4164,18 +4164,17 @@
       "proxy": "BTC",
       "note": "Kraken · XBT/USD spot",
       "stats": {
-        "price": 44459,
-        "d1": -0.71,
+        "price": 47094,
+        "d1": 3.05,
         "day_lo": null,
         "day_hi": null,
         "w52_lo": 43028,
         "w52_hi": 96933,
         "vol": null,
-        "asof": "2026-12-18"
+        "asof": "2026-12-19"
       },
       "daily": {
         "dates": [
-          "2026-04-11",
           "2026-04-12",
           "2026-04-13",
           "2026-04-14",
@@ -4426,10 +4425,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-19"
         ],
         "closes": [
-          73060.6,
           70754.1,
           74441.7,
           74171.4,
@@ -4680,7 +4679,8 @@
           44238.6,
           43980.8,
           44774.6,
-          44458.9
+          45700.1,
+          47094.5
         ]
       },
       "weekly": {
@@ -5208,7 +5208,7 @@
           58865.8,
           50430.0,
           43980.8,
-          44458.9
+          47084.6
         ]
       }
     },

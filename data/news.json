@@ -1,12 +1,12 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-18T11:39:09Z",
+ "updated": "2026-12-19T11:09:13Z",
  "sources": [
   "CNBC",
   "Federal Reserve",
-  "fool.com"
+  "prokerala.com"
  ],
- "considered": 111,
+ "considered": 107,
  "stories": [
   {
    "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -17,7 +17,18 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
    "published": "2026-12-17T15:09:51Z",
-   "score": 8.2
+   "score": 7.6
+  },
+  {
+   "headline": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "prokerala.com",
+   "url": "https://www.prokerala.com/news/articles/a1850940.html",
+   "published": "2026-12-19T08:30:00Z",
+   "score": 7.2
   },
   {
    "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -28,18 +39,7 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "published": "2026-12-18T03:58:03Z",
-   "score": 4.8
-  },
-  {
-   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "published": "2026-12-17T00:01:01Z",
-   "score": 4.6
+   "score": 3.6
   },
   {
    "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the…",
@@ -52,18 +52,7 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "published": "2026-12-17T20:30:00Z",
-   "score": 4.1
-  },
-  {
-   "headline": "Is a Recession Coming in 2027 ? 3 Recession - Resistant Consumer Stocks to Own Either Way .",
-   "summary": "",
-   "category": "equities",
-   "importance": "low",
-   "assets": [],
-   "source": "fool.com",
-   "url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
-   "published": "2026-12-17T10:00:00Z",
-   "score": 4.0
+   "score": 3.5
   }
  ]
 }
