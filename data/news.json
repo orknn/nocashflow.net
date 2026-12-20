@@ -1,24 +1,11 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-19T11:09:13Z",
+ "updated": "2026-12-20T11:17:04Z",
  "sources": [
-  "CNBC",
-  "Federal Reserve",
   "prokerala.com"
  ],
  "considered": 107,
  "stories": [
-  {
-   "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-   "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "published": "2026-12-17T15:09:51Z",
-   "score": 7.6
-  },
   {
    "headline": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
    "summary": "",
@@ -28,31 +15,7 @@
    "source": "prokerala.com",
    "url": "https://www.prokerala.com/news/articles/a1850940.html",
    "published": "2026-12-19T08:30:00Z",
-   "score": 7.2
-  },
-  {
-   "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "published": "2026-12-18T03:58:03Z",
-   "score": 3.6
-  },
-  {
-   "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the…",
-   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "category": "rates",
-   "importance": "low",
-   "assets": [
-    "DXY"
-   ],
-   "source": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "published": "2026-12-17T20:30:00Z",
-   "score": 3.5
+   "score": 6.0
   }
  ]
 }
