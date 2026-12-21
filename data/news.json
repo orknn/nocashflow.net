@@ -1,21 +1,21 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-20T11:17:04Z",
+ "updated": "2026-12-21T13:23:37Z",
  "sources": [
-  "prokerala.com"
+  "businesstimes.com.sg"
  ],
- "considered": 107,
+ "considered": 120,
  "stories": [
   {
-   "headline": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
+   "headline": "Gold rises on softer greenback ahead of key US inflation data",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "prokerala.com",
-   "url": "https://www.prokerala.com/news/articles/a1850940.html",
-   "published": "2026-12-19T08:30:00Z",
-   "score": 6.0
+   "source": "businesstimes.com.sg",
+   "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+   "published": "2026-12-21T06:15:00Z",
+   "score": 4.2
   }
  ]
 }
