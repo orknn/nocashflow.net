@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-12-21T13:01:24Z",
+  "updated": "2026-12-22T12:42:57Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -11,7 +11,7 @@
     {
       "k": "Next FOMC",
       "v": "Jan 27",
-      "d": "40d",
+      "d": "36d",
       "dir": "neu"
     },
     {
@@ -22,25 +22,25 @@
     },
     {
       "k": "US 10Y",
-      "v": "4.90",
+      "v": "4.98",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "2s10s",
-      "v": "+18",
+      "v": "+16",
       "d": "steepening",
       "dir": "up"
     },
     {
       "k": "DXY",
-      "v": "106.09",
+      "v": "106.12",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "F&amp;G",
-      "v": "10",
+      "v": "12",
       "d": "Extreme Fear",
       "dir": "down"
     }
@@ -62,8 +62,8 @@
       "dir": "neu"
     },
     {
-      "v": "2.15%",
-      "sub": "▲ +4bp",
+      "v": "2.17%",
+      "sub": "▲ +2bp",
       "dir": "up"
     }
   ],
@@ -97,7 +97,7 @@
         "dir": "down"
       },
       {
-        "v": "$20B",
+        "v": "$296M",
         "sub": "▼ draining",
         "dir": "down"
       },
@@ -141,14 +141,14 @@
     "y_max": 6.1,
     "stats": [
       {
-        "v": "",
-        "sub": "",
-        "dir": "neu"
+        "v": "$23.5T",
+        "sub": "▲ +5.9% YoY",
+        "dir": "up"
       },
       {
-        "v": "",
-        "sub": "",
-        "dir": "neu"
+        "v": "$5.89T",
+        "sub": "▲ +0.5% 3m",
+        "dir": "up"
       },
       {
         "v": "$281B",
@@ -183,51 +183,51 @@
     "curve": [
       {
         "tenor": "1M",
-        "y": 4.3
+        "y": 4.31
       },
       {
         "tenor": "3M",
-        "y": 4.39
+        "y": 4.42
       },
       {
         "tenor": "6M",
-        "y": 4.58
+        "y": 4.61
       },
       {
         "tenor": "2Y",
-        "y": 4.71
+        "y": 4.81
       },
       {
         "tenor": "5Y",
-        "y": 4.73
+        "y": 4.82
       },
       {
         "tenor": "10Y",
-        "y": 4.9
+        "y": 4.98
       },
       {
         "tenor": "30Y",
-        "y": 5.3
+        "y": 5.37
       }
     ],
     "stats": [
       {
-        "v": "4.71",
+        "v": "4.81",
         "sub": "+0.8%",
         "dir": "neu"
       },
       {
-        "v": "4.90",
+        "v": "4.98",
         "sub": "+1.3%",
         "dir": "neu"
       },
       {
-        "v": "+18bp",
+        "v": "+16bp",
         "sub": "steepening",
         "dir": "up"
       },
       {
-        "v": "389bp",
+        "v": "365bp",
         "sub": "→ calm",
         "dir": "neu"
       }
