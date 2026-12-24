@@ -1,23 +1,69 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-23T12:41:13Z",
+ "updated": "2026-12-24T12:50:07Z",
  "sources": [
-  "CNBC"
+  "570wkbn.iheart.com",
+  "CNBC",
+  "fool.com",
+  "jamaicantimes.com",
+  "wrno.iheart.com"
  ],
- "considered": 85,
+ "considered": 115,
  "stories": [
   {
-   "headline": "Japan’s megabanks are betting billions on India’s credit boom",
-   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-   "category": "fx",
+   "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "category": "rates",
    "importance": "high",
-   "assets": [
-    "DXY"
-   ],
+   "assets": [],
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "published": "2026-12-23T05:07:39Z",
-   "score": 3.3
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "published": "2026-12-23T15:16:06Z",
+   "score": 4.2
+  },
+  {
+   "headline": "Fed Rate Hikes Could Rattle Stocks in 2027 . Here What History Says Investors Should Do .",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/?source=iedfolrf0000001",
+   "published": "2026-12-22T18:15:00Z",
+   "score": 4.0
+  },
+  {
+   "headline": "PCE Report Shows Core Inflation At 3 - Year High | News Talk 99 . 5 WRNO",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "wrno.iheart.com",
+   "url": "https://wrno.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
+   "published": "2026-12-23T14:30:00Z",
+   "score": 3.6
+  },
+  {
+   "headline": "PCE Report Shows Core Inflation At 3 - Year High",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "570wkbn.iheart.com",
+   "url": "https://570wkbn.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
+   "published": "2026-12-23T14:30:00Z",
+   "score": 3.6
+  },
+  {
+   "headline": "US inflation stands at 3 . 8 % in November as consumer spending picks up",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "jamaicantimes.com",
+   "url": "http://www.jamaicantimes.com/news/279521173/us-inflation-stands-at-38-in-november-as-consumer-spending-picks-up",
+   "published": "2026-12-23T21:15:00Z",
+   "score": 3.6
   }
  ]
 }
