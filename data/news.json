@@ -1,68 +1,68 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-24T12:50:07Z",
+ "updated": "2026-12-25T12:35:41Z",
  "sources": [
-  "570wkbn.iheart.com",
   "CNBC",
-  "fool.com",
-  "jamaicantimes.com",
-  "wrno.iheart.com"
+  "deccanchronicle.com",
+  "philstar.com",
+  "rte.ie",
+  "zimbabwestar.com"
  ],
- "considered": 115,
+ "considered": 110,
  "stories": [
+  {
+   "headline": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "zimbabwestar.com",
+   "url": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "published": "2026-12-25T10:15:00Z",
+   "score": 7.2
+  },
+  {
+   "headline": "ECB likely to pause rate hikes at next meeting",
+   "summary": "",
+   "category": "rates",
+   "importance": "medium",
+   "assets": [],
+   "source": "rte.ie",
+   "url": "https://www.rte.ie/news/business/2026/1224/1604009-ecb-hikes/",
+   "published": "2026-12-24T16:00:00Z",
+   "score": 4.6
+  },
   {
    "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
    "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
    "category": "rates",
-   "importance": "high",
+   "importance": "low",
    "assets": [],
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "published": "2026-12-23T15:16:06Z",
-   "score": 4.2
-  },
-  {
-   "headline": "Fed Rate Hikes Could Rattle Stocks in 2027 . Here What History Says Investors Should Do .",
-   "summary": "",
-   "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "fool.com",
-   "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/?source=iedfolrf0000001",
-   "published": "2026-12-22T18:15:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "PCE Report Shows Core Inflation At 3 - Year High | News Talk 99 . 5 WRNO",
-   "summary": "",
-   "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "wrno.iheart.com",
-   "url": "https://wrno.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
-   "published": "2026-12-23T14:30:00Z",
    "score": 3.6
   },
   {
-   "headline": "PCE Report Shows Core Inflation At 3 - Year High",
+   "headline": "More Money in Economy May Not Push Up Inflation , Finds RBI Study",
    "summary": "",
    "category": "rates",
-   "importance": "high",
+   "importance": "low",
    "assets": [],
-   "source": "570wkbn.iheart.com",
-   "url": "https://570wkbn.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
-   "published": "2026-12-23T14:30:00Z",
+   "source": "deccanchronicle.com",
+   "url": "https://www.deccanchronicle.com/business/economics/more-money-in-economy-may-not-push-up-inflation-finds-rbi-study-2017157",
+   "published": "2026-12-24T16:45:00Z",
    "score": 3.6
   },
   {
-   "headline": "US inflation stands at 3 . 8 % in November as consumer spending picks up",
+   "headline": "Food price spikes to stoke inflation",
    "summary": "",
    "category": "rates",
-   "importance": "high",
+   "importance": "low",
    "assets": [],
-   "source": "jamaicantimes.com",
-   "url": "http://www.jamaicantimes.com/news/279521173/us-inflation-stands-at-38-in-november-as-consumer-spending-picks-up",
-   "published": "2026-12-23T21:15:00Z",
+   "source": "philstar.com",
+   "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
+   "published": "2026-12-24T16:45:00Z",
    "score": 3.6
   }
  ]
