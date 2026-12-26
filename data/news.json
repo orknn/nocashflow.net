@@ -1,69 +1,7 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-25T12:35:41Z",
- "sources": [
-  "CNBC",
-  "deccanchronicle.com",
-  "philstar.com",
-  "rte.ie",
-  "zimbabwestar.com"
- ],
- "considered": 110,
- "stories": [
-  {
-   "headline": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
-   "summary": "",
-   "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "zimbabwestar.com",
-   "url": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
-   "published": "2026-12-25T10:15:00Z",
-   "score": 7.2
-  },
-  {
-   "headline": "ECB likely to pause rate hikes at next meeting",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "rte.ie",
-   "url": "https://www.rte.ie/news/business/2026/1224/1604009-ecb-hikes/",
-   "published": "2026-12-24T16:00:00Z",
-   "score": 4.6
-  },
-  {
-   "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "published": "2026-12-23T15:16:06Z",
-   "score": 3.6
-  },
-  {
-   "headline": "More Money in Economy May Not Push Up Inflation , Finds RBI Study",
-   "summary": "",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "deccanchronicle.com",
-   "url": "https://www.deccanchronicle.com/business/economics/more-money-in-economy-may-not-push-up-inflation-finds-rbi-study-2017157",
-   "published": "2026-12-24T16:45:00Z",
-   "score": 3.6
-  },
-  {
-   "headline": "Food price spikes to stoke inflation",
-   "summary": "",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "philstar.com",
-   "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
-   "published": "2026-12-24T16:45:00Z",
-   "score": 3.6
-  }
- ]
+ "updated": "2026-12-26T12:07:28Z",
+ "sources": [],
+ "considered": 85,
+ "stories": []
 }
