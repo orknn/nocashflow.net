@@ -61,10 +61,10 @@ html[data-theme="dark"] body.lq:not(.fe-matrix) :is(.kpi,.tile,.bul-row,.rg,.fac
 html[data-theme="dark"] body.lq:not(.fe-matrix) .acard{border-color:rgba(236,234,227,.2)}
 html[data-theme="dark"] body.lq:not(.fe-matrix) .nav-theme i{background:linear-gradient(90deg,transparent 50%,currentColor 50%)}
 html[data-theme="dark"]{color-scheme:dark}
-/* market mood (Fear & Greed) — set by build.py on <body data-mood> */
-body[data-mood="fear"]{--mood:#6FB2FF}
+/* market mood (VIX) — set by build.py on <body data-mood> */
+body[data-mood="calm"]{--mood:#6FB2FF}
 body[data-mood="neutral"]{--mood:#E8B04A}
-body[data-mood="greed"]{--mood:#2FBF71}
+body[data-mood="stress"]{--mood:#FF4B26}
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}

@@ -59,7 +59,7 @@ LIQUID_FONTS_URL = ("https://fonts.googleapis.com/css2"
                     "?family=Bricolage+Grotesque:opsz,wght@12..96,300..700"
                     "&family=Geist+Mono:wght@400;500"
                     "&family=Instrument+Serif:ital@0;1&display=swap")
-LIQUID_ASSET_V = "11"   # bump to bust caches when liquid.css / liquid.js change
+LIQUID_ASSET_V = "12"   # bump to bust caches when liquid.css / liquid.js change
 DESIGN_KINDS = {"article": "liquid", "fe-essay": "liquid", "indicator": "liquid"}
 
 
@@ -141,12 +141,18 @@ THEME_SCRIPT = (
 
 
 def _mood():
-    """Market mood from the committed Fear & Greed snapshot: fear / neutral / greed."""
-    try:
-        v = int(MARKET["instruments"]["fg"]["px"])
-        return "fear" if v < 35 else ("greed" if v > 55 else "neutral")
-    except Exception:
+    """Market mood from the VIX snapshot (equities): under 20 calm, 20-30 uneasy, over 30 stressed."""
+    v = _vix_value()
+    if v is None:
         return "neutral"
+    return "calm" if v < 20 else ("neutral" if v <= 30 else "stress")
+
+
+def _vix_value():
+    try:
+        return float(str(MARKET["instruments"]["vix"]["px"]).replace(",", ""))
+    except Exception:
+        return None
 
 
 def _fg_value():
@@ -158,27 +164,27 @@ def _fg_value():
 
 
 MOOD_LABEL = {
-    "en": {"fear": "fearful", "neutral": "undecided", "greed": "greedy"},
-    "tr": {"fear": "korkuyor", "neutral": "kararsız", "greed": "açgözlü"},
+    "en": {"stress": "stressed", "neutral": "uneasy", "calm": "calm"},
+    "tr": {"stress": "stresli", "neutral": "tedirgin", "calm": "sakin"},
 }
 
 
 def _mood_line(lang):
-    """One honest sentence in the footer: how the market feels today (real F&G)."""
-    v, _ = _fg_value()
+    """One honest sentence in the footer: how the market feels today (real VIX)."""
+    v = _vix_value()
     if v is None:
         return ""
     m = _mood()
     if lang == "en":
-        txt = f"Today the market is {MOOD_LABEL['en'][m]} — Fear &amp; Greed {v}/100."
+        txt = f"Today the market is {MOOD_LABEL['en'][m]} — VIX {v:.1f}."
     else:
-        txt = f"Bugün piyasa {MOOD_LABEL['tr'][m]} — Fear &amp; Greed {v}/100."
+        txt = f"Bugün piyasa {MOOD_LABEL['tr'][m]} — VIX {_trnum(f'{v:.1f}')}."
     return f'<div class="mood-line"><span class="mood-dot"></span>{txt}</div>'
 
 
 def _mood_pill(lang):
-    """Compact badge above the hero title — real F&G, mood-coloured."""
-    v, label = _fg_value()
+    """Compact badge above the hero title — real VIX, mood-coloured."""
+    v = _vix_value()
     if v is None:
         return ""
     m = _mood()
@@ -187,7 +193,7 @@ def _mood_pill(lang):
     return (f'<div class="mood-pill" data-m="{m}"><span class="mp-dot"></span>'
             f'<span class="mp-k">{head}</span>'
             f'<span class="mp-w">{word}</span>'
-            f'<span class="mp-v">F&amp;G {v}</span></div>')
+            f'<span class="mp-v">VIX {v:.1f}</span></div>')
 
 
 # ── generative hero frieze: the real US yield curve, redrawn on every build ──
@@ -349,14 +355,14 @@ def inject_cal_brief(html, lang):
 def inject_snapshot_note(html, lang):
     if "<!--NCF:SNAP_NOTE-->" not in html:
         return html
-    v, label = _fg_value()
+    v = _vix_value() or 0
     stamp = _fmt_stamp(MARKET.get("asof", ""), lang)
     if lang == "en":
-        txt = (f"Live snapshot as of {stamp}. Crypto Fear &amp; Greed at {v}/100 ({label}). "
+        txt = (f"Live snapshot as of {stamp}. VIX at {v:.1f}. "
                f'The full picture — calendar, Fed watch and the desk note — is in '
                f'<a href="/bulletins/daily/latest.en.html" target="_blank" rel="noopener">today\'s issue →</a>')
     else:
-        txt = (f"Canlı görüntü, {stamp} itibarıyla. Kripto Fear &amp; Greed {v}/100 ({_trl(label, lang)}). "
+        txt = (f"Canlı görüntü, {stamp} itibarıyla. VIX {_trnum(f'{v:.1f}')}. "
                f'Tam resim — takvim, Fed takibi ve masa notu — '
                f'<a href="/bulletins/daily/latest.tr.html" target="_blank" rel="noopener">bugünkü sayıda →</a>')
     return html.replace("<!--NCF:SNAP_NOTE-->", txt)
@@ -436,12 +442,12 @@ def gloss_wrap(prose, lang):
 # ── shared navigation (key, label_en, label_tr, href_en, href_tr) ────────────
 NAV = [
     ("home",      "Home",      "Ana Sayfa", "/",                   "/tr/"),
+    ("finance-eng", "Finance Engineering", "Finance Engineering", "/finance-engineering.html", "/tr/finance-engineering.html"),
     ("articles",  "Articles",  "Yazılar",   "/articles.html",      "/tr/yazilar.html"),
     ("macro",     "Macro",     "Makro",     "/macro.html",         "/tr/macro.html"),
     ("calendar",  "Calendar",  "Takvim",    "/calendar.html",      "/tr/takvim.html"),
-    ("dashboard", "Dashboard", "Panel",     "/dashboard.html",     "/tr/dashboard.html"),
+    # the dashboard stays reachable by URL but is not linked while it shows demo data
     ("bulletin",  "Bulletin",  "Bülten",    "/bulletin_page.html", "/tr/bulletin_page.html"),
-    ("finance-eng", "Finance Engineering", "Finance Engineering", "/finance-engineering.html", "/tr/finance-engineering.html"),
     ("about",     "About",     "Hakkında",  "/about.html",         "/tr/hakkinda.html"),
 ]
 
@@ -450,7 +456,7 @@ SUBSCRIBE = {"en": ("Subscribe", "/bulletin_page.html"),
 
 FOOTER = {
     "en": {
-        "brand_desc": "Independent macro &amp; markets, published daily. Sourced data, no fabrication.",
+        "brand_desc": "Finance engineering, costs and markets, by a finance controller. Sourced data, no fabrication.",
         "col_pages": "Pages", "col_content": "Content", "col_social": "Social",
         "l_home": "Home", "l_articles": "Articles", "l_macro": "Macro", "l_dashboard": "Dashboard",
         "l_bulletin": "Bulletin", "l_about": "About", "l_glossary": "Glossary",
@@ -461,7 +467,7 @@ FOOTER = {
         "disclaimer": "This site is for information only and does not provide investment advice.",
     },
     "tr": {
-        "brand_desc": "Bağımsız makro &amp; piyasa, her gün yayımlanır. Kaynaklı veri, uydurma yok.",
+        "brand_desc": "Bir finansal kontrolörden finance engineering, maliyet ve piyasalar. Kaynaklı veri, uydurma yok.",
         "col_pages": "Sayfalar", "col_content": "İçerik", "col_social": "Sosyal",
         "l_home": "Ana Sayfa", "l_articles": "Yazılar", "l_macro": "Makro", "l_dashboard": "Panel",
         "l_bulletin": "Bülten", "l_about": "Hakkında", "l_glossary": "Sözlük",
@@ -484,12 +490,12 @@ PAGES = {
         "nav_key": "home", "splash": True, "cursor": True, "design": "liquid",
         "paths": {"en": "/", "tr": "/tr/"},
         "out":   {"en": "index.html", "tr": "tr/index.html"},
-        "title": {"en": "NoCashFlow — Macro &amp; Market Analysis",
-                  "tr": "NoCashFlow — Makro &amp; Piyasa Analizi"},
-        "desc":  {"en": "Data-driven macro analysis every morning, with a deep dive every Sunday — oil shocks, smart money, nuclear energy, Fed policy. From Barcelona.",
-                  "tr": "Her sabah veri odaklı makro analiz, her pazar derin bir analiz — petrol şokları, akıllı para, nükleer enerji, Fed politikası. Barcelona'dan."},
-        "og_desc": {"en": "Data-driven macro analysis every morning, plus a deep dive every Sunday. Macro, crypto and commodities — primary source, always linked.",
-                    "tr": "Her sabah veri odaklı makro analiz, her pazar derin analiz. Makro, kripto ve emtia — birincil kaynak, her zaman bağlantılı."},
+        "title": {"en": "NoCashFlow — Finance Engineering &amp; Markets | Orkun Biçen",
+                  "tr": "NoCashFlow — Finance Engineering &amp; Piyasalar | Orkun Biçen"},
+        "desc":  {"en": "A finance controller in Barcelona writes about AI in finance teams, what things really cost, and the tools he builds. Plus macro and markets from primary data.",
+                  "tr": "Barcelona'da bir finansal kontrolörden: finans ekiplerinde yapay zekâ, gerçek maliyetler ve kendi kurduğu araçlar. Yanında birincil veriden makro ve piyasalar."},
+        "og_desc": {"en": "AI in finance teams, real costs and self-built tools, by a finance controller. Plus macro and markets from primary data.",
+                    "tr": "Finans ekiplerinde yapay zekâ, gerçek maliyetler ve kendi kurduğum araçlar. Yanında birincil veriden makro ve piyasalar."},
     },
     "macro": {
         "nav_key": "macro", "design": "liquid",
@@ -547,8 +553,8 @@ PAGES = {
         "out":   {"en": "bulletin_page.html", "tr": "tr/bulletin_page.html"},
         "title": {"en": "Bulletin — NoCashFlow | The Daily Macro Brief",
                   "tr": "Bülten — NoCashFlow | Günlük Makro Özet"},
-        "desc":  {"en": "The NoCashFlow Bulletin — a morning macro snapshot, crypto signals, Fed watch and the economic calendar. Free, every morning.",
-                  "tr": "NoCashFlow Bülteni — sabah makro özeti, kripto sinyalleri, Fed takibi ve ekonomik takvim. Ücretsiz, her sabah."},
+        "desc":  {"en": "The NoCashFlow Bulletin — a morning macro snapshot, equities and commodities, Fed watch and the economic calendar. Free, every morning.",
+                  "tr": "NoCashFlow Bülteni — sabah makro özeti, hisse ve emtia, Fed takibi ve ekonomik takvim. Ücretsiz, her sabah."},
     },
     "hakkinda": {
         "nav_key": "about", "design": "liquid",
@@ -556,8 +562,8 @@ PAGES = {
         "out":   {"en": "about.html", "tr": "tr/hakkinda.html"},
         "title": {"en": "About — NoCashFlow | Orkun Biçen",
                   "tr": "Hakkında — NoCashFlow | Orkun Biçen"},
-        "desc":  {"en": "Orkun Biçen — Finance Business Partner (FP&amp;A &amp; controlling), macro analyst and trader. Founder of NoCashFlow.",
-                  "tr": "Orkun Biçen — Finance Business Partner (FP&amp;A &amp; controlling), makro analist ve trader. NoCashFlow'un kurucusu."},
+        "desc":  {"en": "Orkun Biçen, finance controller in Barcelona. FP&amp;A, controlling and self-built finance tools. Founder of NoCashFlow.",
+                  "tr": "Orkun Biçen, Barcelona'da finansal kontrolör. FP&amp;A, controlling ve kendi kurduğu finans araçları. NoCashFlow'un kurucusu."},
     },
     "sozluk": {
         "nav_key": None, "design": "liquid",  # glossary lives in the footer, not the primary nav
@@ -612,6 +618,9 @@ PAGES = {
 }
 
 # ── helpers ──────────────────────────────────────────────────────────────────
+UNLISTED = {"dashboard"}   # built, but out of the nav, sitemap and search while it shows demo data
+
+
 def _exists(lang, page):
     return (CONTENT / lang / f"{page}.html").exists()
 
@@ -635,6 +644,9 @@ CALENDAR = _load_data("calendar.json")
 MACRO = _load_data("macro.json")
 MARKETS = _load_data("markets.json")        # dashboard "the tape" feed (Phase 1)
 MACRO2 = _load_data("macro2.json")           # macro "the regime" page feed (Phase 2)
+for _c in (MACRO2 or {}).get("regime_tape", []):   # the feed's last cell is a crypto index; show the VIX instead
+    if "F&" in _c.get("k", ""):
+        _c.update(k="VIX", v=MARKET.get("instruments", {}).get("vix", {}).get("px", "—"), d="", dir="neu")
 MACRO_NOTES = _load_data("macro-notes.json")  # human-authored read/notes (Phase 2)
 WATCHLISTS = _load_data("watchlists.json")   # curated lists + movers (dashboard §06/§07)
 CHARTS = _load_data("charts.json")           # main-chart series (kept for the live feed)
@@ -955,7 +967,7 @@ def head(page, lang):
     if page == "hakkinda":
         site_schema = json.dumps({
             "@context": "https://schema.org", "@type": "Person", "name": "Orkun Biçen",
-            "url": canonical, "jobTitle": "Finance Business Partner",
+            "url": canonical, "jobTitle": "Finance Controller",
             "worksFor": {"@type": "Organization", "name": "NoCashFlow", "url": SITE_URL},
             "sameAs": ["https://twitter.com/No_CashFlow", "https://www.linkedin.com/in/orkunbicen/"],
         }, ensure_ascii=False)
@@ -986,7 +998,7 @@ def head(page, lang):
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>{p["title"][lang]}</title>
 <meta name="description" content="{p["desc"][lang]}"/>
-<meta name="robots" content="max-image-preview:large"/>
+<meta name="robots" content="{"noindex, follow" if page in UNLISTED else "max-image-preview:large"}"/>
 <link rel="canonical" href="{canonical}"/>
 {alt_html}
 <meta property="og:title" content="{p["title"][lang]}"/>
@@ -1225,7 +1237,7 @@ LQ_UI = {
 }
 # thin market line on inner pages (decision #3 default: no dark ticker bar)
 LQ_TAPE = [("spx", "S&amp;P 500"), ("gold", "Gold"), ("us10y", "US 10Y"), ("dxy", "DXY"),
-           ("vix", "VIX"), ("brent", "Brent"), ("btc", "BTC"), ("eth", "ETH")]
+           ("vix", "VIX"), ("brent", "Brent"), ("eurusd", "EUR/USD")]
 
 
 def _lq_nav(active_key, lang, sw_href):
@@ -1295,9 +1307,9 @@ def _lq_footer(lang):
       <p>{f['brand_desc']}</p>
       {_mood_line(lang)}
     </div>
-{col(f['col_pages'], [(f['l_home'], fl('/', '/tr/'), ''), (f['l_articles'], fl('/articles.html', '/tr/yazilar.html'), ''),
+{col(f['col_pages'], [(f['l_home'], fl('/', '/tr/'), ''), ('Finance Engineering', fl('/finance-engineering.html', '/tr/finance-engineering.html'), ''), (f['l_articles'], fl('/articles.html', '/tr/yazilar.html'), ''),
                       (f['l_macro'], fl('/macro.html', '/tr/macro.html'), ''), (f['l_indicators'], fl('/now/', '/tr/simdi/'), ''),
-                      (f['l_calendar'], fl('/calendar.html', '/tr/takvim.html'), ''), (f['l_dashboard'], fl('/dashboard.html', '/tr/dashboard.html'), '')])}
+                      (f['l_calendar'], fl('/calendar.html', '/tr/takvim.html'), '')])}
 {col(f['col_content'], [(f['l_bulletin'], fl('/bulletin_page.html', '/tr/bulletin_page.html'), ''), (f['l_archive'], fl('/archive.html', '/tr/arsiv.html'), ''),
                         (f['l_widget'], fl('/embed.html', '/tr/embed.html'), ''), (f['l_about'], fl('/about.html', '/tr/hakkinda.html'), ''),
                         (f['l_glossary'], fl('/glossary.html', '/tr/sozluk.html'), '')])}
@@ -1395,7 +1407,7 @@ def scripts(page, lang):
     if foot:
         out.append(foot)
     else:                                       # default ticker init (e.g. legal pages)
-        out.append("<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','btc','eth'] });</script>")
+        out.append("<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','eurusd'] });</script>")
     out.append(
         "<script>document.querySelectorAll('[data-set-lang]').forEach(function(a){"
         "a.addEventListener('click',function(){try{localStorage.setItem('ncf_lang',"
@@ -2110,15 +2122,16 @@ LQ_HOME = {
     "en": {"snap": "Snapshot", "mood": "Market mood", "lead": "Lead story", "read": "Read the piece",
            "read_cur": "Read",
            "names": {"btc": "Bitcoin", "eth": "Ether", "spx": "S&amp;P 500", "gold": "Gold", "brent": "Brent",
-                     "dxy": "DXY", "vix": "VIX", "eurusd": "EUR/USD"}},
+                     "dxy": "DXY", "vix": "VIX", "eurusd": "EUR/USD", "us10y": "US 10Y"}},
     "tr": {"snap": "Anlık görüntü", "mood": "Piyasa modu", "lead": "Manşet", "read": "Yazıyı oku",
            "read_cur": "Oku",
            "names": {"btc": "Bitcoin", "eth": "Ether", "spx": "S&amp;P 500", "gold": "Altın", "brent": "Brent",
-                     "dxy": "DXY", "vix": "VIX", "eurusd": "EUR/USD"}},
+                     "dxy": "DXY", "vix": "VIX", "eurusd": "EUR/USD", "us10y": "ABD 10Y"}},
 }
-LQ_CHIPS = ["btc", "spx", "gold", "brent", "dxy"]
-LQ_MARQUEE = ["btc", "eth", "spx", "gold", "brent", "dxy", "vix", "eurusd"]
-LQ_STATS = ["vix", "dxy", "eth"]
+LQ_CHIPS = ["spx", "us10y", "gold", "brent", "eurusd"]
+LQ_MARQUEE = ["spx", "us10y", "gold", "brent", "dxy", "vix", "eurusd"]
+LQ_STATS = ["us10y", "dxy", "eurusd"]
+LQ_HOME_SKIP = {"circle", "smart-money"}   # crypto pieces: in the archive, not on the front page
 LQ_ROWS = 4                      # article rows under the lead (demo shows four)
 
 
@@ -2164,8 +2177,11 @@ def inject_liquid_home(html, lang):
     fill = {}
 
     fill["ASOF"] = f'{T["snap"]} · {_lq_date(MARKET.get("asof"), lang, True)}'
-    fg = inst.get("fg", {})
-    fill["MOOD"] = (f'{T["mood"]} · {_trl(fg.get("chg", "—"), lang)} · {fg.get("px", "—")}/100' if fg else T["mood"] + " · —")
+    vix = _vix_value()
+    nf = _trnum if lang == "tr" else (lambda x: x)
+    vix_s = nf(f"{vix:.1f}") if vix is not None else "—"
+    mood_w = MOOD_LABEL[lang][_mood()].capitalize() if vix is not None else "—"
+    fill["MOOD"] = f'{T["mood"]} · {mood_w} · VIX {vix_s}'
 
     curve = [{"l": c["l"], "v": c["v"]} for c in (MACRO.get("curve") or []) if c.get("v") is not None]
     fill["CURVE"] = "data-curve='" + json.dumps(curve, separators=(",", ":")) + "'" if len(curve) >= 2 else ""
@@ -2189,7 +2205,26 @@ def inject_liquid_home(html, lang):
         f'<div><div class="v" data-scr>{_trl(c["v"], lang)}</div><div class="d mono">{_trl(c.get("d"), lang) or "&nbsp;"}</div></div></div>'
         for i, c in enumerate((MACRO2 or {}).get("regime_tape", [])))
 
-    order = [s for s in ARTICLE_ORDER if s in ARTICLES and (CONTENT / "articles" / s / f"{lang}.html").exists()]
+    # Finance Engineering leads the front page: newest essay as the lead, the rest as rows
+    fe = sorted((k for k in FE_ESSAYS if (CONTENT / "fe" / k / f"{lang}.html").exists()),
+                key=lambda k: FE_ESSAYS[k]["date"], reverse=True)
+    if fe:
+        a = FE_ESSAYS[fe[0]]
+        l1, l2 = (a.get("lead") or {}).get(lang) or (a["title"][lang], "")
+        title = (f'<span class="ln"><span>{l1}</span></span>'
+                 + (f'<span class="ln" style="--i:1"><span><em>{l2}</em></span></span>' if l2 else ""))
+        fill["FELEAD"] = (
+            f'<div class="lead rv"><h3><a href="{fe_path(fe[0], lang)}">{title}</a></h3>'
+            f'<div class="fade" style="--i:3"><span class="mono">{a["cat"][lang]} · {a["date_disp"][lang]} · {a["read"][lang]}</span>'
+            f'<p>{a["dek"][lang]}</p><a class="btn" href="{fe_path(fe[0], lang)}" data-magnet>'
+            f'<span>{T["read"]}</span><span class="ar" aria-hidden="true">→</span></a></div></div>')
+        fill["FEROWS"] = "".join(
+            f'<a class="row" href="{fe_path(k, lang)}" data-cur-label="{T["read_cur"]}">'
+            f'<span class="n">{FE_ESSAYS[k]["num"]}</span><h4>{FE_ESSAYS[k]["title"][lang]}</h4>'
+            f'<span class="meta mono">{FE_ESSAYS[k]["cat"][lang]} · {FE_ESSAYS[k]["date_disp"][lang]}</span>'
+            f'<span class="ar" aria-hidden="true">→</span></a>' for k in fe[1:])
+
+    order = [s for s in ARTICLE_ORDER if s in ARTICLES and s not in LQ_HOME_SKIP and (CONTENT / "articles" / s / f"{lang}.html").exists()]
     if order:
         a = ARTICLES[order[0]]
         l1, l2 = (a.get("lead") or {}).get(lang) or (a["title"][lang], "")
@@ -2207,23 +2242,23 @@ def inject_liquid_home(html, lang):
             f'<span class="ar" aria-hidden="true">→</span></a>'
             for s in order[1:1 + LQ_ROWS])
 
-    v, lbl = _fg_value()
-    lbl = _trl(lbl, lang)
+    # gauge: VIX 10 → far left (calm), VIX 40 → far right (stressed)
+    v = max(0, min(100, round((vix - 10) / 30 * 100))) if vix is not None else None
     ticks = "".join(
         f'<line x1="{200 + 188 * math.cos(math.pi * (1 - i / 20)):.1f}" y1="{200 - 188 * math.sin(math.pi * (1 - i / 20)):.1f}" '
         f'x2="{200 + (200 if i % 5 == 0 else 193) * math.cos(math.pi * (1 - i / 20)):.1f}" '
         f'y2="{200 - (200 if i % 5 == 0 else 193) * math.sin(math.pi * (1 - i / 20)):.1f}"/>'
         for i in range(21))
     fill["GAUGE"] = (
-        f'<div class="gauge" data-value="{v if v is not None else 0}" role="img" aria-label="Fear &amp; Greed {v if v is not None else "—"}/100">'
+        f'<div class="gauge" data-value="{v if v is not None else 0}" role="img" aria-label="VIX {vix_s}">'
         '<svg viewBox="0 0 400 215" aria-hidden="true"><defs><linearGradient id="lq-gg" x1="0" x2="1">'
-        '<stop offset="0" stop-color="#6FB2FF"/><stop offset=".5" stop-color="#ECEAE3"/><stop offset="1" stop-color="#2FBF71"/></linearGradient></defs>'
+        '<stop offset="0" stop-color="#6FB2FF"/><stop offset=".5" stop-color="#ECEAE3"/><stop offset="1" stop-color="#FF4B26"/></linearGradient></defs>'
         '<path class="arc" d="M20 200 A180 180 0 0 1 380 200" stroke="rgba(236,234,227,.12)"/>'
         f'<path class="arc arc-val" d="M20 200 A180 180 0 0 1 380 200" stroke="url(#lq-gg)" pathLength="100" stroke-dasharray="{v if v is not None else 0} 100"/>'
         f'<g stroke="rgba(236,234,227,.3)">{ticks}</g>'
         f'<g class="needle" style="--deg:{-90 + (v or 0) * 1.8}deg"><line x1="200" y1="200" x2="200" y2="34" stroke="#FF4B26" stroke-width="2"/>'
         '<circle cx="200" cy="34" r="5" fill="#FF4B26"/></g></svg>'
-        f'<div class="num"><b data-scr>{v if v is not None else "—"}</b><em>{lbl or ""}</em></div></div>')
+        f'<div class="num"><b data-scr>{vix_s}</b><em>{mood_w}</em></div></div>')
 
     odds = _lq_upcoming_odds((MACRO2 or {}).get("fed", {}).get("cut_odds", []), (MACRO2 or {}).get("updated", ""))
     if odds:
@@ -2260,6 +2295,8 @@ def render(page, lang):
         "",
     ])
     # fill build-time snapshots (market values + macro KPIs + economic calendar)
+    fed = next((c["v"] for c in (MACRO2 or {}).get("regime_tape", []) if c.get("k") == "Fed Funds"), "—")
+    html = html.replace("<!--NCF:FEDRATE-->", fed)
     html = html.replace("<!--NCF:HERO-->", hero_frieze(lang))
     html = html.replace("<!--NCF:MOOD-->", _mood_pill(lang))
     html = html.replace("<!--NCF:PULSECHART-->", pulse_chart(lang))
@@ -2600,7 +2637,7 @@ def render_article(slug, lang):
 
     scripts_html = (
         '<script src="/app.js?v=mx2"></script>\n'
-        "<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','btc','eth'] });</script>\n"
+        "<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','eurusd'] });</script>\n"
         "<script>document.querySelectorAll('[data-set-lang]').forEach(function(a){"
         "a.addEventListener('click',function(){try{localStorage.setItem('ncf_lang',"
         "a.getAttribute('data-set-lang'));}catch(e){}});});</script>"
@@ -2620,6 +2657,7 @@ FE_ESSAYS = {
         "cat": {"en": "Teardown", "tr": "Teardown"},
         "date_disp": {"en": "Aug 9, 2026", "tr": "9 Ağu 2026"},
         "read": {"en": "10 min read", "tr": "10 dk okuma"},
+        "lead": {"en": ("Zero fake", "numbers."), "tr": ("Sıfır uydurma", "veri.")},
         "title": {"en": "Zero Fabricated Data — Except the Ones I Wrote Myself",
                   "tr": "Sıfır Uydurma Veri — Kendi Yazdıklarım Hariç"},
         "dek": {"en": "I built an equity research pipeline so a language model could never invent a number. It worked. Then I found three fabricated numbers in it. All of them were mine.",
@@ -2729,7 +2767,7 @@ def render_fe_essay(key, lang):
 
     scripts_html = (
         '<script src="/app.js?v=mx2"></script>\n'
-        "<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','btc','eth'] });</script>\n"
+        "<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','eurusd'] });</script>\n"
         "<script>document.querySelectorAll('[data-set-lang]').forEach(function(a){"
         "a.addEventListener('click',function(){try{localStorage.setItem('ncf_lang',"
         "a.getAttribute('data-set-lang'));}catch(e){}});});</script>"
@@ -2749,7 +2787,7 @@ def _xml_escape(s):
 
 def _indexable_pairs():
     """(en_url, tr_url) for every indexable page + article + indicator."""
-    out = [(SITE_URL + p["paths"]["en"], SITE_URL + p["paths"]["tr"]) for p in PAGES.values()]
+    out = [(SITE_URL + p["paths"]["en"], SITE_URL + p["paths"]["tr"]) for k, p in PAGES.items() if k not in UNLISTED]
     out += [(SITE_URL + article_path(s, "en"), SITE_URL + article_path(s, "tr")) for s in ARTICLE_ORDER]
     out += [(SITE_URL + fe_path(k, "en"), SITE_URL + fe_path(k, "tr")) for k in FE_ESSAYS]
     out += [(SITE_URL + "/now/", SITE_URL + "/tr/simdi/")]
@@ -2984,7 +3022,7 @@ def _ind_chrome_ticker():
 def _ind_scripts():
     return (
         '<script src="/app.js?v=mx2"></script>\n'
-        "<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','btc','eth'] });</script>\n"
+        "<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','eurusd'] });</script>\n"
         "<script>document.querySelectorAll('[data-set-lang]').forEach(function(a){"
         "a.addEventListener('click',function(){try{localStorage.setItem('ncf_lang',"
         "a.getAttribute('data-set-lang'));}catch(e){}});});</script>"

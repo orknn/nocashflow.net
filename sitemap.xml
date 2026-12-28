@@ -61,18 +61,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/articles.html"/>
   </url>
   <url>
-    <loc>https://nocashflow.net/dashboard.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/dashboard.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/dashboard.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/dashboard.html"/>
-  </url>
-  <url>
-    <loc>https://nocashflow.net/tr/dashboard.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/dashboard.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/dashboard.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/dashboard.html"/>
-  </url>
-  <url>
     <loc>https://nocashflow.net/bulletin_page.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/bulletin_page.html"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/bulletin_page.html"/>
