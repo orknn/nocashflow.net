@@ -1,6 +1,18 @@
 {
-  "asof": "2026-12-27T11:39:48Z",
+  "asof": "2026-12-28T14:00:07Z",
   "events": [
+    {
+      "dt_utc": "2026-12-28 14:30:00",
+      "cet_date": "2026-12-28",
+      "wd": 0,
+      "time": "15:30",
+      "event": "President Trump Speaks",
+      "country": "US",
+      "impact": "medium",
+      "prev": "—",
+      "est": "—",
+      "act": "—"
+    },
     {
       "dt_utc": "2026-12-30 19:00:00",
       "cet_date": "2026-12-30",
