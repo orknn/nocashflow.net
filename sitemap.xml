@@ -37,18 +37,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/calendar.html"/>
   </url>
   <url>
-    <loc>https://nocashflow.net/embed.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/embed.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/embed.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/embed.html"/>
-  </url>
-  <url>
-    <loc>https://nocashflow.net/tr/embed.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/embed.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/embed.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/embed.html"/>
-  </url>
-  <url>
     <loc>https://nocashflow.net/articles.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/articles.html"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/yazilar.html"/>
@@ -325,18 +313,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/now/"/>
   </url>
   <url>
-    <loc>https://nocashflow.net/now/crypto-fear-greed.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/now/crypto-fear-greed.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/simdi/kripto-korku-acgozluluk-endeksi.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/now/crypto-fear-greed.html"/>
-  </url>
-  <url>
-    <loc>https://nocashflow.net/tr/simdi/kripto-korku-acgozluluk-endeksi.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/now/crypto-fear-greed.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/simdi/kripto-korku-acgozluluk-endeksi.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/now/crypto-fear-greed.html"/>
-  </url>
-  <url>
     <loc>https://nocashflow.net/now/vix-volatility-index.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/now/vix-volatility-index.html"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/simdi/vix-volatilite-endeksi.html"/>
@@ -371,18 +347,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/now/us-10y-2y-yield-spread.html"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/simdi/abd-10y-2y-getiri-farki.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/now/us-10y-2y-yield-spread.html"/>
-  </url>
-  <url>
-    <loc>https://nocashflow.net/now/btc-funding-rate.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/now/btc-funding-rate.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/simdi/btc-funding-rate.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/now/btc-funding-rate.html"/>
-  </url>
-  <url>
-    <loc>https://nocashflow.net/tr/simdi/btc-funding-rate.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/now/btc-funding-rate.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/simdi/btc-funding-rate.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/now/btc-funding-rate.html"/>
   </url>
   <url>
     <loc>https://nocashflow.net/now/fed-funds-rate.html</loc>

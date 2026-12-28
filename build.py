@@ -446,8 +446,7 @@ NAV = [
     ("articles",  "Articles",  "Yazılar",   "/articles.html",      "/tr/yazilar.html"),
     ("macro",     "Macro",     "Makro",     "/macro.html",         "/tr/macro.html"),
     ("calendar",  "Calendar",  "Takvim",    "/calendar.html",      "/tr/takvim.html"),
-    # the dashboard stays reachable by URL but is not linked while it shows demo data
-    ("bulletin",  "Bulletin",  "Bülten",    "/bulletin_page.html", "/tr/bulletin_page.html"),
+    # not linked here: the dashboard (demo data) and the bulletin (on hold; Subscribe still points to its page)
     ("about",     "About",     "Hakkında",  "/about.html",         "/tr/hakkinda.html"),
 ]
 
@@ -551,10 +550,10 @@ PAGES = {
         "nav_key": "bulletin", "design": "liquid",
         "paths": {"en": "/bulletin_page.html", "tr": "/tr/bulletin_page.html"},
         "out":   {"en": "bulletin_page.html", "tr": "tr/bulletin_page.html"},
-        "title": {"en": "Bulletin — NoCashFlow | The Daily Macro Brief",
-                  "tr": "Bülten — NoCashFlow | Günlük Makro Özet"},
-        "desc":  {"en": "The NoCashFlow Bulletin — a morning macro snapshot, equities and commodities, Fed watch and the economic calendar. Free, every morning.",
-                  "tr": "NoCashFlow Bülteni — sabah makro özeti, hisse ve emtia, Fed takibi ve ekonomik takvim. Ücretsiz, her sabah."},
+        "title": {"en": "Subscribe — NoCashFlow | New articles by email",
+                  "tr": "Abone Ol — NoCashFlow | Yeni yazılar e-postanda"},
+        "desc":  {"en": "New NoCashFlow articles by email: finance engineering, costs and markets. Free, no spam.",
+                  "tr": "Yeni NoCashFlow yazıları e-postanda: finance engineering, maliyetler ve piyasalar. Ücretsiz, spam yok."},
     },
     "hakkinda": {
         "nav_key": "about", "design": "liquid",
@@ -618,7 +617,7 @@ PAGES = {
 }
 
 # ── helpers ──────────────────────────────────────────────────────────────────
-UNLISTED = {"dashboard"}   # built, but out of the nav, sitemap and search while it shows demo data
+UNLISTED = {"dashboard", "embed"}   # built, but out of the nav, sitemap and search while it shows demo data
 
 
 def _exists(lang, page):
@@ -1311,7 +1310,7 @@ def _lq_footer(lang):
                       (f['l_macro'], fl('/macro.html', '/tr/macro.html'), ''), (f['l_indicators'], fl('/now/', '/tr/simdi/'), ''),
                       (f['l_calendar'], fl('/calendar.html', '/tr/takvim.html'), '')])}
 {col(f['col_content'], [(f['l_bulletin'], fl('/bulletin_page.html', '/tr/bulletin_page.html'), ''), (f['l_archive'], fl('/archive.html', '/tr/arsiv.html'), ''),
-                        (f['l_widget'], fl('/embed.html', '/tr/embed.html'), ''), (f['l_about'], fl('/about.html', '/tr/hakkinda.html'), ''),
+                        (f['l_about'], fl('/about.html', '/tr/hakkinda.html'), ''),
                         (f['l_glossary'], fl('/glossary.html', '/tr/sozluk.html'), '')])}
 {col(f['col_social'], [('Twitter / X', 'https://twitter.com/No_CashFlow', ext), ('LinkedIn', 'https://www.linkedin.com/in/orkunbicen/', ext),
                        (f['l_rss'], fl('/feed-en.xml', '/feed-tr.xml'), ''), (f['l_email'], 'mailto:orkun@nocashflow.net', '')])}
@@ -2482,11 +2481,11 @@ def article_subscribe(lang):
     piece is the likeliest subscriber. Same contract as the home form
     (data-newsletter, lang radios, .nl-hp honeypot; app.js initForms)."""
     tr = lang == "tr"
-    k = "Bülten" if tr else "Newsletter"
+    k = "Yeni yazılar" if tr else "New articles"
     h = "Bir sonrakini <em>kaçırma.</em>" if tr else "Don't miss <em>the next one.</em>"
-    p = ("Her pazar haftalık bülten, yeni yazılar çıktıkça gelen kutunda. Ücretsiz, spam yok, istediğinde çık."
+    p = ("Yeni bir yazı çıktığında tek e-posta. Ücretsiz, spam yok, istediğinde çık."
          if tr else
-         "The weekly bulletin every Sunday, new pieces as they land. Free, no spam, leave any time.")
+         "One email when a new article is out. Free, no spam, leave any time.")
     btn = "Abone Ol" if tr else "Subscribe"
     aria = "E-posta" if tr else "Email"
     return f"""
@@ -2791,7 +2790,7 @@ def _indexable_pairs():
     out += [(SITE_URL + article_path(s, "en"), SITE_URL + article_path(s, "tr")) for s in ARTICLE_ORDER]
     out += [(SITE_URL + fe_path(k, "en"), SITE_URL + fe_path(k, "tr")) for k in FE_ESSAYS]
     out += [(SITE_URL + "/now/", SITE_URL + "/tr/simdi/")]
-    out += [(SITE_URL + indicator_path(s, "en"), SITE_URL + indicator_path(s, "tr")) for s in INDICATOR_ORDER]
+    out += [(SITE_URL + indicator_path(s, "en"), SITE_URL + indicator_path(s, "tr")) for s in INDICATOR_LISTED]
     return out
 
 
@@ -2924,6 +2923,8 @@ INDICATORS = {
                    "Ekonomi genelinde borçlanma maliyetlerini belirler ve risk varlıkları, dolar ve getiri eğrisi için en çok izlenen tek rakamdır. Kaynak: FRED (DFEDTARU)."]},
     },
 }
+# crypto indicators keep their URLs but are out of the hub and the sitemap
+INDICATOR_LISTED = [s for s in INDICATORS if s not in ("btc-funding-rate", "crypto-fear-greed")]
 INDICATOR_ORDER = list(INDICATORS.keys())
 
 
@@ -3079,11 +3080,11 @@ def render_indicator_hub(lang):
     alt_en, alt_tr = SITE_URL + "/now/", SITE_URL + "/tr/simdi/"
     sw_href = "/tr/simdi/" if lang == "en" else "/now/"
     title = "Live Market Indicators" if lang == "en" else "Canlı Piyasa Göstergeleri"
-    lead = ("Key macro &amp; crypto indicators, updated every day from primary sources — each with a plain explanation."
+    lead = ("Key macro indicators, updated every day from primary sources — each with a plain explanation."
             if lang == "en" else
-            "Önemli makro &amp; kripto göstergeleri, her gün birincil kaynaklardan güncellenir — her biri sade açıklamayla.")
+            "Önemli makro göstergeler, her gün birincil kaynaklardan güncellenir — her biri sade açıklamayla.")
     cards = []
-    for s in INDICATOR_ORDER:
+    for s in INDICATOR_LISTED:
         val, interp, dirc, _ = _ind_reading(s, lang)
         t = INDICATORS[s].get("short", {}).get(lang) or re.sub(r"\s—.*$", "", INDICATORS[s]["title"][lang])
         cls = f" {dirc}" if dirc in ("up", "dn") else ""
