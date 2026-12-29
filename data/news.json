@@ -1,69 +1,69 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-28T14:35:53Z",
+ "updated": "2026-12-29T13:59:32Z",
  "sources": [
-  "businesstimes.com.sg",
-  "businesstoday.in",
   "fool.com",
-  "greenevillesun.com",
-  "newsweek.com"
+  "hellenicshippingnews.com",
+  "newsweek.com",
+  "theepochtimes.com",
+  "wsoctv.com"
  ],
- "considered": 116,
+ "considered": 110,
  "stories": [
   {
-   "headline": "Gold , silver prices slide again : Rising crude , rate hike fears weigh on bullion ; expert weighs in",
+   "headline": "New Chair and Rate Hikes : The Federal Reserve in 2026",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "businesstoday.in",
-   "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-slide-again-rising-crude-rate-hike-fears-weigh-on-bullion-expert-weighs-in-575863-2026-12-28",
-   "published": "2026-12-28T07:30:00Z",
+   "source": "theepochtimes.com",
+   "url": "https://www.theepochtimes.com/business/new-chair-and-rate-hikes-the-federal-reserves-2026-post-6142119",
+   "published": "2026-12-29T12:00:00Z",
    "score": 5.2
-  },
-  {
-   "headline": "Economists Raise 2027 Inflation , Interest Rate Fears Ahead of New Year",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "newsweek.com",
-   "url": "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550",
-   "published": "2026-12-28T12:00:00Z",
-   "score": 4.2
-  },
-  {
-   "headline": "Inflation Is Heating Up Again . Here What History Says Warren Buffett Would Recommend to Investors Right Now .",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "fool.com",
-   "url": "https://www.fool.com/investing/2026/12/28/inflation-is-heating-up-again-heres-what-history-says-warren-buffett-would-recommend-to-investors-right-now/",
-   "published": "2026-12-28T09:45:00Z",
-   "score": 4.2
-  },
-  {
-   "headline": "Federal Reserve minutes dominate a holiday - shortened week , providing insight into inflation fight",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "greenevillesun.com",
-   "url": "http://www.greenevillesun.com/business/ap_business/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/article_732b7354-802e-5bdf-ae29-760f2f442965.html",
-   "published": "2026-12-28T07:30:00Z",
-   "score": 4.2
   },
   {
    "headline": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
    "summary": "",
    "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "hellenicshippingnews.com",
+   "url": "https://www.hellenicshippingnews.com/us-fed-minutes-in-focus-as-wall-street-weighs-another-rate-hike-in-january-2027/",
+   "published": "2026-12-28T14:15:00Z",
+   "score": 4.6
+  },
+  {
+   "headline": "Financial predictions : What next for inflation , interest rates , home prices and credit scores",
+   "summary": "",
+   "category": "rates",
    "importance": "medium",
    "assets": [],
-   "source": "businesstimes.com.sg",
-   "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
-   "published": "2026-12-27T10:00:00Z",
-   "score": 4.0
+   "source": "wsoctv.com",
+   "url": "https://www.wsoctv.com/news/financial/OAVVP227WQ3ATILWIIIZVQOOFA/",
+   "published": "2026-12-28T15:30:00Z",
+   "score": 3.6
+  },
+  {
+   "headline": "Economists Raise 2027 Inflation , Interest Rate Fears Ahead of New Year",
+   "summary": "",
+   "category": "rates",
+   "importance": "low",
+   "assets": [],
+   "source": "newsweek.com",
+   "url": "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550",
+   "published": "2026-12-28T12:00:00Z",
+   "score": 3.0
+  },
+  {
+   "headline": "Inflation Is Heating Up Again . Here What History Says Warren Buffett Would Recommend to Investors Right Now .",
+   "summary": "",
+   "category": "rates",
+   "importance": "low",
+   "assets": [],
+   "source": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/28/inflation-is-heating-up-again-heres-what-history-says-warren-buffett-would-recommend-to-investors-right-now/",
+   "published": "2026-12-28T09:45:00Z",
+   "score": 3.0
   }
  ]
 }
