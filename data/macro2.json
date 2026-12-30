@@ -1,6 +1,6 @@
 {
   "_note": "Live: FRED + DefiLlama + Atlanta Fed + Polymarket (cut odds). Manual (no free API): dot plot, ISM, global M2.",
-  "updated": "2026-12-29T13:37:11Z",
+  "updated": "2026-12-30T12:52:55Z",
   "regime_tape": [
     {
       "k": "Fed Funds",
@@ -11,7 +11,7 @@
     {
       "k": "Next FOMC",
       "v": "Jan 27",
-      "d": "29d",
+      "d": "28d",
       "dir": "neu"
     },
     {
@@ -28,19 +28,19 @@
     },
     {
       "k": "2s10s",
-      "v": "+19",
+      "v": "+22",
       "d": "steepening",
       "dir": "up"
     },
     {
       "k": "DXY",
-      "v": "106.50",
+      "v": "106.92",
       "d": "",
       "dir": "neu"
     },
     {
       "k": "F&amp;G",
-      "v": "12",
+      "v": "10",
       "d": "Extreme Fear",
       "dir": "down"
     }
@@ -62,9 +62,9 @@
       "dir": "neu"
     },
     {
-      "v": "2.17%",
-      "sub": "▼ -1bp",
-      "dir": "down"
+      "v": "2.20%",
+      "sub": "▲ +3bp",
+      "dir": "up"
     }
   ],
   "fed": {
@@ -97,7 +97,7 @@
         "dir": "down"
       },
       {
-        "v": "$850M",
+        "v": "$725M",
         "sub": "▼ draining",
         "dir": "down"
       },
@@ -151,7 +151,7 @@
         "dir": "up"
       },
       {
-        "v": "$280B",
+        "v": "$281B",
         "sub": "USDC $69B",
         "dir": "up"
       }
@@ -183,15 +183,15 @@
     "curve": [
       {
         "tenor": "1M",
-        "y": 4.35
+        "y": 4.36
       },
       {
         "tenor": "3M",
-        "y": 4.46
+        "y": 4.5
       },
       {
         "tenor": "6M",
-        "y": 4.66
+        "y": 4.64
       },
       {
         "tenor": "2Y",
@@ -199,7 +199,7 @@
       },
       {
         "tenor": "5Y",
-        "y": 4.86
+        "y": 4.87
       },
       {
         "tenor": "10Y",
@@ -207,7 +207,7 @@
       },
       {
         "tenor": "30Y",
-        "y": 5.43
+        "y": 5.44
       }
     ],
     "stats": [
@@ -222,12 +222,12 @@
         "dir": "neu"
       },
       {
-        "v": "+19bp",
+        "v": "+22bp",
         "sub": "steepening",
         "dir": "up"
       },
       {
-        "v": "353bp",
+        "v": "352bp",
         "sub": "→ calm",
         "dir": "neu"
       }

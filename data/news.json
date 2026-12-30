@@ -1,69 +1,69 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-29T13:59:32Z",
+ "updated": "2026-12-30T13:15:11Z",
  "sources": [
-  "fool.com",
+  "econotimes.com",
+  "foxbusiness.com",
   "hellenicshippingnews.com",
-  "newsweek.com",
-  "theepochtimes.com",
-  "wsoctv.com"
+  "livemint.com",
+  "theepochtimes.com"
  ],
- "considered": 110,
+ "considered": 111,
  "stories": [
   {
-   "headline": "New Chair and Rate Hikes : The Federal Reserve in 2026",
+   "headline": "Fed Minutes May Clarify Inflation Outlook After December Rate Increase",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
+   "source": "econotimes.com",
+   "url": "https://econotimes.com/Fed-Minutes-May-Clarify-Inflation-Outlook-After-December-Rate-Increase-1790694",
+   "published": "2026-12-30T08:45:00Z",
+   "score": 5.2
+  },
+  {
+   "headline": "Gold rebounds after a sharp sell - off , but rate hike fears persist : What does this mean for investors heading into 2027 ?",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "livemint.com",
+   "url": "https://www.livemint.com/money/personal-finance/gold-rebounds-after-a-sharp-sell-off-but-rate-hike-fears-persist-what-does-this-mean-for-investors-heading-into-2027-11798547637061.html",
+   "published": "2026-12-29T14:45:00Z",
+   "score": 4.6
+  },
+  {
+   "headline": "New Chair and Rate Hikes : The Federal Reserve in 2026",
+   "summary": "",
+   "category": "rates",
+   "importance": "medium",
+   "assets": [],
    "source": "theepochtimes.com",
    "url": "https://www.theepochtimes.com/business/new-chair-and-rate-hikes-the-federal-reserves-2026-post-6142119",
    "published": "2026-12-29T12:00:00Z",
-   "score": 5.2
+   "score": 4.0
   },
   {
    "headline": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
    "summary": "",
    "category": "rates",
-   "importance": "high",
+   "importance": "medium",
    "assets": [],
    "source": "hellenicshippingnews.com",
    "url": "https://www.hellenicshippingnews.com/us-fed-minutes-in-focus-as-wall-street-weighs-another-rate-hike-in-january-2027/",
    "published": "2026-12-28T14:15:00Z",
-   "score": 4.6
+   "score": 4.0
   },
   {
-   "headline": "Financial predictions : What next for inflation , interest rates , home prices and credit scores",
+   "headline": "CFOs plan to raise prices 4 % in 2027 amid inflation and rate concerns",
    "summary": "",
    "category": "rates",
    "importance": "medium",
    "assets": [],
-   "source": "wsoctv.com",
-   "url": "https://www.wsoctv.com/news/financial/OAVVP227WQ3ATILWIIIZVQOOFA/",
-   "published": "2026-12-28T15:30:00Z",
+   "source": "foxbusiness.com",
+   "url": "https://www.foxbusiness.com/economy/companies-plan-2027-price-hikes-americans-keep-paying",
+   "published": "2026-12-29T23:45:00Z",
    "score": 3.6
-  },
-  {
-   "headline": "Economists Raise 2027 Inflation , Interest Rate Fears Ahead of New Year",
-   "summary": "",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "newsweek.com",
-   "url": "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550",
-   "published": "2026-12-28T12:00:00Z",
-   "score": 3.0
-  },
-  {
-   "headline": "Inflation Is Heating Up Again . Here What History Says Warren Buffett Would Recommend to Investors Right Now .",
-   "summary": "",
-   "category": "rates",
-   "importance": "low",
-   "assets": [],
-   "source": "fool.com",
-   "url": "https://www.fool.com/investing/2026/12/28/inflation-is-heating-up-again-heres-what-history-says-warren-buffett-would-recommend-to-investors-right-now/",
-   "published": "2026-12-28T09:45:00Z",
-   "score": 3.0
   }
  ]
 }
