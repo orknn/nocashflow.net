@@ -1,69 +1,69 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2026-12-30T13:15:11Z",
+ "updated": "2026-12-31T13:32:27Z",
  "sources": [
   "econotimes.com",
-  "foxbusiness.com",
-  "hellenicshippingnews.com",
   "livemint.com",
-  "theepochtimes.com"
+  "moneycontrol.com",
+  "newser.com",
+  "prokerala.com"
  ],
- "considered": 111,
+ "considered": 113,
  "stories": [
   {
-   "headline": "Fed Minutes May Clarify Inflation Outlook After December Rate Increase",
-   "summary": "",
-   "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "econotimes.com",
-   "url": "https://econotimes.com/Fed-Minutes-May-Clarify-Inflation-Outlook-After-December-Rate-Increase-1790694",
-   "published": "2026-12-30T08:45:00Z",
-   "score": 5.2
-  },
-  {
-   "headline": "Gold rebounds after a sharp sell - off , but rate hike fears persist : What does this mean for investors heading into 2027 ?",
+   "headline": "US Markets Today : Dow Jones , Nasdaq Futures trade mixed after FOMC meeting minutes ; will Fed hike interest in Jan ?",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
    "source": "livemint.com",
-   "url": "https://www.livemint.com/money/personal-finance/gold-rebounds-after-a-sharp-sell-off-but-rate-hike-fears-persist-what-does-this-mean-for-investors-heading-into-2027-11798547637061.html",
-   "published": "2026-12-29T14:45:00Z",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-dow-jones-nasdaq-futures-trade-mixed-after-fomc-meeting-minutes-will-fed-hike-interest-in-jan-11798695354411.html",
+   "published": "2026-12-31T06:30:00Z",
+   "score": 5.2
+  },
+  {
+   "headline": "US Fed minutes signal further rate hikes",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "prokerala.com",
+   "url": "https://www.prokerala.com/news/articles/a1855586.html",
+   "published": "2026-12-31T07:00:00Z",
+   "score": 5.2
+  },
+  {
+   "headline": "Kalyan , Titan , other gold jewellery stocks decline up to 4 % on rate hike concerns",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "moneycontrol.com",
+   "url": "https://www.moneycontrol.com/news/business/markets/kalyan-titan-other-gold-jewellery-stocks-decline-up-to-4-on-rate-hike-concerns-14114448.html",
+   "published": "2026-12-31T07:45:00Z",
+   "score": 5.2
+  },
+  {
+   "headline": "Fed Minutes Point to More , Possibly Faster Rate Hikes",
+   "summary": "",
+   "category": "rates",
+   "importance": "high",
+   "assets": [],
+   "source": "newser.com",
+   "url": "https://www.newser.com/story/402520/fed-minutes-point-to-more-possibly-faster-rate-hikes.html",
+   "published": "2026-12-30T22:15:00Z",
    "score": 4.6
   },
   {
-   "headline": "New Chair and Rate Hikes : The Federal Reserve in 2026",
+   "headline": "Fed Minutes May Clarify Inflation Outlook After December Rate Increase",
    "summary": "",
    "category": "rates",
    "importance": "medium",
    "assets": [],
-   "source": "theepochtimes.com",
-   "url": "https://www.theepochtimes.com/business/new-chair-and-rate-hikes-the-federal-reserves-2026-post-6142119",
-   "published": "2026-12-29T12:00:00Z",
+   "source": "econotimes.com",
+   "url": "https://econotimes.com/Fed-Minutes-May-Clarify-Inflation-Outlook-After-December-Rate-Increase-1790694",
+   "published": "2026-12-30T08:45:00Z",
    "score": 4.0
-  },
-  {
-   "headline": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "hellenicshippingnews.com",
-   "url": "https://www.hellenicshippingnews.com/us-fed-minutes-in-focus-as-wall-street-weighs-another-rate-hike-in-january-2027/",
-   "published": "2026-12-28T14:15:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "CFOs plan to raise prices 4 % in 2027 amid inflation and rate concerns",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "foxbusiness.com",
-   "url": "https://www.foxbusiness.com/economy/companies-plan-2027-price-hikes-americans-keep-paying",
-   "published": "2026-12-29T23:45:00Z",
-   "score": 3.6
   }
  ]
 }
