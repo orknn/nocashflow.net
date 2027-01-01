@@ -59,7 +59,7 @@ LIQUID_FONTS_URL = ("https://fonts.googleapis.com/css2"
                     "?family=Bricolage+Grotesque:opsz,wght@12..96,300..700"
                     "&family=Geist+Mono:wght@400;500"
                     "&family=Instrument+Serif:ital@0;1&display=swap")
-LIQUID_ASSET_V = "12"   # bump to bust caches when liquid.css / liquid.js change
+LIQUID_ASSET_V = "13"   # bump to bust caches when liquid.css / liquid.js change
 DESIGN_KINDS = {"article": "liquid", "fe-essay": "liquid", "indicator": "liquid"}
 
 
@@ -462,8 +462,8 @@ FOOTER = {
         "l_email": "Email", "bottom_about": "About", "bottom_subscribe": "Subscribe",
         "l_privacy": "Privacy", "l_legal": "Legal Notice", "l_disclaimer": "Disclaimer",
         "l_archive": "Archive", "l_rss": "RSS", "l_indicators": "Live Indicators",
-        "l_calendar": "Economic Calendar", "l_widget": "Embed Widget",
-        "disclaimer": "This site is for information only and does not provide investment advice.",
+        "l_calendar": "Economic Calendar", "l_lab": "Numbers Lab", "l_widget": "Embed Widget",
+        "disclaimer": "For information only, not investment advice. A personal, independent project, not affiliated with any employer.",
     },
     "tr": {
         "brand_desc": "Bir finansal kontrolörden finance engineering, maliyet ve piyasalar. Kaynaklı veri, uydurma yok.",
@@ -473,8 +473,8 @@ FOOTER = {
         "l_email": "E-posta", "bottom_about": "Hakkında", "bottom_subscribe": "Abone Ol",
         "l_privacy": "Gizlilik", "l_legal": "Yasal Bildirim", "l_disclaimer": "Feragatname",
         "l_archive": "Arşiv", "l_rss": "RSS", "l_indicators": "Canlı Göstergeler",
-        "l_calendar": "Ekonomik Takvim", "l_widget": "Widget Göm",
-        "disclaimer": "Bu site yalnızca bilgilendirme amaçlıdır ve yatırım tavsiyesi içermez.",
+        "l_calendar": "Ekonomik Takvim", "l_lab": "Rakam Laboratuvarı", "l_widget": "Widget Göm",
+        "disclaimer": "Yalnızca bilgi amaçlıdır, yatırım tavsiyesi değildir. Kişisel ve bağımsız bir projedir, hiçbir işverenle bağlantısı yoktur.",
     },
 }
 
@@ -581,6 +581,15 @@ PAGES = {
                   "tr": "Finance Engineering — NoCashFlow | Nasıl kuruldu"},
         "desc":  {"en": "How NoCashFlow is engineered — the data pipeline, the automation, and the rule that every number is sourced, never fabricated.",
                   "tr": "NoCashFlow nasıl mühendislik edildi — veri pipeline'ı, otomasyon ve her rakamın kaynaklı, asla uydurma olmaması ilkesi."},
+    },
+    "lab": {
+        "nav_key": "finance-eng", "design": "liquid",
+        "paths": {"en": "/lab.html", "tr": "/tr/laboratuvar.html"},
+        "out":   {"en": "lab.html", "tr": "tr/laboratuvar.html"},
+        "title": {"en": "Numbers Lab — NoCashFlow | Interactive finance models",
+                  "tr": "Rakam Laboratuvarı — NoCashFlow | Etkileşimli finans modelleri"},
+        "desc":  {"en": "Interactive finance models by a controller: the cost of waiting for power, price and quantity variance, and where the money in a data center goes. Excel included.",
+                  "tr": "Bir kontrolörden etkileşimli finans modelleri: elektriği beklemenin maliyeti, fiyat ve miktar sapması, data center'da paranın gittiği yer. Excel dosyasıyla."},
     },
     "disclaimer": {
         "nav_key": None, "design": "liquid",
@@ -1306,7 +1315,7 @@ def _lq_footer(lang):
       <p>{f['brand_desc']}</p>
       {_mood_line(lang)}
     </div>
-{col(f['col_pages'], [(f['l_home'], fl('/', '/tr/'), ''), ('Finance Engineering', fl('/finance-engineering.html', '/tr/finance-engineering.html'), ''), (f['l_articles'], fl('/articles.html', '/tr/yazilar.html'), ''),
+{col(f['col_pages'], [(f['l_home'], fl('/', '/tr/'), ''), ('Finance Engineering', fl('/finance-engineering.html', '/tr/finance-engineering.html'), ''), (f['l_lab'], fl('/lab.html', '/tr/laboratuvar.html'), ''), (f['l_articles'], fl('/articles.html', '/tr/yazilar.html'), ''),
                       (f['l_macro'], fl('/macro.html', '/tr/macro.html'), ''), (f['l_indicators'], fl('/now/', '/tr/simdi/'), ''),
                       (f['l_calendar'], fl('/calendar.html', '/tr/takvim.html'), '')])}
 {col(f['col_content'], [(f['l_bulletin'], fl('/bulletin_page.html', '/tr/bulletin_page.html'), ''), (f['l_archive'], fl('/archive.html', '/tr/arsiv.html'), ''),
@@ -2506,6 +2515,18 @@ def article_subscribe(lang):
     </section>"""
 
 
+IN_SHORT = json.loads((CONTENT / "in-short.json").read_text(encoding="utf-8"))
+
+
+def in_short(slug, lang):
+    """Three-sentence summary box at the top of the longer pieces (content/in-short.json)."""
+    t = IN_SHORT.get(slug, {}).get(lang)
+    if not t:
+        return ""
+    k = "In short" if lang == "en" else "Kısaca"
+    return f'<div class="in-short"><p class="k">{k}</p><p>{t}</p></div>\n'
+
+
 def render_article(slug, lang):
     a = ARTICLES[slug]
     title, dek = a["title"][lang], a["dek"][lang]
@@ -2562,7 +2583,7 @@ def render_article(slug, lang):
                 '<div id="read-progress" aria-hidden="true"></div>\n')
 
     # glossary tooltips (terms from sozluk, defined per language)
-    prose = gloss_wrap(prose, lang)
+    prose = in_short(slug, lang) + gloss_wrap(prose, lang)
 
     # prev / next within the series (ARTICLE_ORDER is newest-first)
     idx = ARTICLE_ORDER.index(slug)
@@ -2708,7 +2729,8 @@ def render_fe_essay(key, lang):
     title, dek = a["title"][lang], a["dek"][lang]
     canonical = SITE_URL + fe_path(key, lang)
     alt_en, alt_tr = SITE_URL + fe_path(key, "en"), SITE_URL + fe_path(key, "tr")
-    prose = _read(f"fe/{key}/{lang}.html")
+    prose = gloss_wrap(_read(f"fe/{key}/{lang}.html"), lang)
+    prose = re.sub(r'(<div class="byline">.*?</div>\n)', lambda m: m.group(1) + in_short(key, lang), prose, count=1, flags=re.S)
     feed = "/feed-en.xml" if lang == "en" else "/feed-tr.xml"
     hub = "/finance-engineering.html" if lang == "en" else "/tr/finance-engineering.html"
     back = "← Finance Engineering"
@@ -2817,8 +2839,8 @@ def _rfc822(date_str):
 
 def generate_feeds():
     for lang, fname, title, desc in (
-        ("en", "feed-en.xml", "NoCashFlow — Articles", "Daily macro &amp; market analysis from nocashflow.net"),
-        ("tr", "feed-tr.xml", "NoCashFlow — Yazılar", "nocashflow.net'ten günlük makro &amp; piyasa analizi"),
+        ("en", "feed-en.xml", "NoCashFlow — Articles", "Finance engineering, costs and markets from nocashflow.net"),
+        ("tr", "feed-tr.xml", "NoCashFlow — Yazılar", "nocashflow.net'ten finance engineering, maliyet ve piyasa yazıları"),
     ):
         items = []
         for slug in ARTICLE_ORDER:

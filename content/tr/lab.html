@@ -1,0 +1,54 @@
+<header class="page-head">
+  <div class="page-eyebrow">Finance Engineering <span class="divider"></span> <span class="muted">Güncelleme: 1 Ocak 2027</span></div>
+  <h1 class="page-title">Rakam <em>Laboratuvarı</em></h1>
+  <p class="page-dek">Elinle oynayabileceğin küçük modeller. Bir girdiyi değiştir, maliyete ne yaptığını gör. Her varsayım grafiğin altında yazıyor.</p>
+</header>
+
+<div class="lab" data-lab="{&quot;unit_mo&quot;: &quot;ay&quot;, &quot;near&quot;: &quot;Çok yaklaştın.&quot;, &quot;far&quot;: &quot;{n} puan uzaktaydın.&quot;, &quot;ans&quot;: &quot;Gerçek: %3.&quot;, &quot;items&quot;: [&quot;Sunucular&quot;, &quot;Tesis&quot;, &quot;Ağ&quot;, &quot;Enerji&quot;, &quot;Vergiler&quot;, &quot;Bakım&quot;, &quot;Personel&quot;, &quot;Diğer&quot;], &quot;yr&quot;: &quot;yılda&quot;, &quot;share&quot;: &quot;toplam içindeki payı&quot;, &quot;b&quot;: &quot;Bütçe&quot;, &quot;pr&quot;: &quot;Fiyat&quot;, &quot;qt&quot;: &quot;Miktar&quot;, &quot;ac&quot;: &quot;Gerçekleşen&quot;, &quot;chartaria&quot;: &quot;Şelale grafiği&quot;, &quot;treearia&quot;: &quot;Kalem bazında yıllık maliyet&quot;}">
+  <section class="lab-c" id="wait" aria-labelledby="lab-h1">
+    <div class="lab-t"><span class="mono">01 · Senaryo sürgüsü</span><h2 id="lab-h1">Elektriği beklemenin faturası ne?</h2><p>Bir data center yarısına kadar yapılmış olabilir. Şebeke bağlantısı gecikirse yine de gelir getirmez. Harcanmış para ise maliyet yazmaya devam eder.</p></div>
+    <div class="lab-b">
+      <div class="lab-r"><label for="lab-mw">Tesis gücü</label><input id="lab-mw" type="range" min="10" max="200" step="10" value="60"/><output id="lab-mw-o" for="lab-mw"></output></div>
+      <div class="lab-r"><label for="lab-mo">Gecikme</label><input id="lab-mo" type="range" min="0" max="36" step="1" value="12"/><output id="lab-mo-o" for="lab-mo"></output></div>
+      <p class="lab-big" aria-live="polite" aria-atomic="true"><b id="lab-cost">27,2</b><span>milyon $ finansman maliyeti</span></p>
+      <p class="lab-sm mono"><span>her ay gecikme için: <b id="lab-pm">2,3</b></span><span>Harcanmış para: <b id="lab-sp">341</b></span></p>
+      <details class="lab-how"><summary>Nasıl hesaplandı?</summary><p>Finansman maliyeti = güç × watt başına inşaat maliyeti × harcanmış pay × sermaye maliyeti × ay ÷ 12. İnşaat maliyeti watt başına 11,35 $: Turner &amp; Townsend Data Centre Construction Cost Index’in Madrid rakamı (26 Ekim 2026). Paranın %50’sinin harcanmış olması ve yıllık %8 sermaye maliyeti benim varsayımım. Basit faiz; kaçan kira ve çipler dahil değil. <a href="https://www.turnerandtownsend.com/news/surging-demand-for-ai-drives-race-to-deliver-data-centre-mega-projects/" target="_blank" rel="noopener">Kaynak: Turner &amp; Townsend</a></p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="variance" aria-labelledby="lab-h2">
+    <div class="lab-t"><span class="mono">02 · Fiyat ve miktar şelalesi</span><h2 id="lab-h2">Bütçe aşıldı. Peki kimin yüzünden?</h2><p>Bütçe 1.000 adet ve tanesi 10.000 € idi. Gerçekleşen fiyatı ve miktarı değiştir. Grafik farkı ikiye ayırır: piyasanın yaptığı ve ekibin yaptığı.</p>
+      <p class="lab-dl"><a class="lk" href="/downloads/fiyat-miktar-modeli.xlsx" download>Excel modelini indir ↓</a><span>Formüller açık. Kendi rakamlarını mavi hücrelere yaz.</span></p></div>
+    <div class="lab-b">
+      <svg id="lab-wf" class="lab-wf" viewBox="0 0 560 270" role="img" aria-label="Şelale grafiği"></svg>
+      <div class="lab-r"><label for="lab-ap">Gerçekleşen fiyat</label><input id="lab-ap" type="range" min="6000" max="20000" step="500" value="14000"/><output id="lab-ap-o" for="lab-ap"></output></div>
+      <div class="lab-r"><label for="lab-aq">Gerçekleşen miktar</label><input id="lab-aq" type="range" min="600" max="1400" step="50" value="900"/><output id="lab-aq-o" for="lab-aq"></output></div>
+      <details class="lab-how"><summary>Nasıl hesaplandı?</summary><p>Fiyat etkisi = (gerçekleşen fiyat − bütçe fiyatı) × gerçekleşen miktar. Miktar etkisi = (gerçekleşen miktar − bütçe miktarı) × bütçe fiyatı. İkisinin toplamı her zaman toplam farkı verir. Rakamlar örnektir, bir şirkete ait değildir.</p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="guess" aria-labelledby="lab-h3">
+    <div class="lab-t"><span class="mono">03 · Önce tahmin et, sonra gör</span><h2 id="lab-h3">Kaç CFO gerçekten AI yüzünden kadro azalttı?</h2><p>İki yıl önce finans yöneticilerinin %57’si AI’ın finans kadrolarını azaltacağını düşünüyordu. Bugün bu yüzden gerçekten kadro azalttığını söyleyenler sence yüzde kaç?</p></div>
+    <div class="lab-b">
+      <div class="lab-r"><label for="lab-g">Tahminin</label><input id="lab-g" type="range" min="0" max="100" step="1" value="40"/><output id="lab-g-o" for="lab-g"></output></div>
+      <div class="lab-bars">
+        <div><span>Beklenti</span><i><b style="width:57%"></b></i><em class="mono">%57</em></div>
+        <div><span>Tahminin</span><i><b id="lab-gb" class="me" style="width:40%"></b></i><em class="mono" id="lab-gv">%40</em></div>
+        <div><span>Gerçek</span><i><b id="lab-rb" class="hot" style="width:0"></b></i><em class="mono" id="lab-rv">?</em></div>
+      </div>
+      <button class="btn" id="lab-go" type="button"><span>Cevabı göster</span></button>
+      <p class="lab-msg" id="lab-msg" aria-live="polite" aria-atomic="true"></p>
+      <details class="lab-how"><summary>Nasıl hesaplandı?</summary><p>Datarails’in, binden fazla çalışanı olan ABD şirketlerinde 270 finans yöneticisiyle yaptığı anket. Journal of Accountancy, 22 Ekim 2026. %9 işe alımı durdurmuş, %7 yeni kadro açmış. Datarails finans ekiplerine yazılım satıyor, bunu akılda tutmak lazım. <a href="https://www.journalofaccountancy.com/news/2026/oct/ai-is-reshaping-finance-jobs-rather-than-eliminating-them-survey-finds/" target="_blank" rel="noopener">Kaynak: Journal of Accountancy</a></p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="cost" aria-labelledby="lab-h4">
+    <div class="lab-t"><span class="mono">04 · Treemap</span><h2 id="lab-h4">Bir AI data center’da para nereye gidiyor?</h2><p>Bir gigavatlık AI data center’ın yıllık maliyeti, kalem kalem. Kutu büyüdükçe fatura büyüyor. Okumak için bir kutu seç.</p></div>
+    <div class="lab-b">
+      <div id="lab-tm" class="lab-tm" role="group" aria-label="Kalem bazında yıllık maliyet"></div>
+      <p class="lab-big sm" aria-live="polite" aria-atomic="true"><b id="lab-tv">5,0 milyar $</b><span id="lab-tt"></span></p>
+      <details class="lab-how"><summary>Nasıl hesaplandı?</summary><p>Epoch AI’ın, ABD’li bir bulut şirketine ait tipik 1 GW’lık tesis için maliyet modeli, 14 Mayıs 2026 (CC BY 4.0). Baştaki yatırım varlık ömrüne yayılmış: BT ekipmanı için 5 yıl, bina için 14 yıl. “Diğer” kalemi arazi, altyapı bağlantısı ve suyu topladığım gruptur. Genelleştirilmiş bir model, belirli bir tesis değil. <a href="https://epoch.ai/data-insights/ai-datacenter-cost-breakdown" target="_blank" rel="noopener">Kaynak: Epoch AI</a></p></details>
+    </div>
+  </section>
+  <p class="lab-note">Bunlar öğretici modeller, yatırım ya da hukuk tavsiyesi değil. NoCashFlow kişisel ve bağımsız bir projedir. Geçmişteki ya da bugünkü hiçbir işverenle bağlantısı yoktur.</p>
+</div>

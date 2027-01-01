@@ -1,0 +1,54 @@
+<header class="page-head">
+  <div class="page-eyebrow">Finance Engineering <span class="divider"></span> <span class="muted">Updated: January 1, 2027</span></div>
+  <h1 class="page-title">Numbers <em>Lab</em></h1>
+  <p class="page-dek">Small models you can move. Change an input, see what it does to the cost. Every assumption is written under its chart.</p>
+</header>
+
+<div class="lab" data-lab="{&quot;unit_mo&quot;: &quot;months&quot;, &quot;near&quot;: &quot;Very close.&quot;, &quot;far&quot;: &quot;You were {n} points away.&quot;, &quot;ans&quot;: &quot;Actual: 3%.&quot;, &quot;items&quot;: [&quot;Servers&quot;, &quot;Facility&quot;, &quot;Network&quot;, &quot;Energy&quot;, &quot;Taxes&quot;, &quot;Maintenance&quot;, &quot;Staff&quot;, &quot;Other&quot;], &quot;yr&quot;: &quot;per year&quot;, &quot;share&quot;: &quot;of the total&quot;, &quot;b&quot;: &quot;Budget&quot;, &quot;pr&quot;: &quot;Price&quot;, &quot;qt&quot;: &quot;Quantity&quot;, &quot;ac&quot;: &quot;Actual&quot;, &quot;chartaria&quot;: &quot;Waterfall chart&quot;, &quot;treearia&quot;: &quot;Yearly cost by item&quot;}">
+  <section class="lab-c" id="wait" aria-labelledby="lab-h1">
+    <div class="lab-t"><span class="mono">01 · Scenario slider</span><h2 id="lab-h1">What does waiting for power cost?</h2><p>A data center can be half built and still earn nothing if the grid connection is late. The money already spent keeps costing money.</p></div>
+    <div class="lab-b">
+      <div class="lab-r"><label for="lab-mw">Size</label><input id="lab-mw" type="range" min="10" max="200" step="10" value="60"/><output id="lab-mw-o" for="lab-mw"></output></div>
+      <div class="lab-r"><label for="lab-mo">Delay</label><input id="lab-mo" type="range" min="0" max="36" step="1" value="12"/><output id="lab-mo-o" for="lab-mo"></output></div>
+      <p class="lab-big" aria-live="polite" aria-atomic="true"><b id="lab-cost">27.2</b><span>million $ of financing cost</span></p>
+      <p class="lab-sm mono"><span>per month of delay: <b id="lab-pm">2.3</b></span><span>Already spent: <b id="lab-sp">341</b></span></p>
+      <details class="lab-how"><summary>How is this calculated?</summary><p>Financing cost = size × build cost per watt × share already spent × cost of capital × months ÷ 12. Build cost is $11.35 per watt, the Madrid figure in the Turner &amp; Townsend Data Centre Construction Cost Index (October 26, 2026). The 50% spent and the 8% yearly cost of capital are my assumptions. Simple interest, no lost rent, no chips. <a href="https://www.turnerandtownsend.com/news/surging-demand-for-ai-drives-race-to-deliver-data-centre-mega-projects/" target="_blank" rel="noopener">Source: Turner &amp; Townsend</a></p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="variance" aria-labelledby="lab-h2">
+    <div class="lab-t"><span class="mono">02 · Price and quantity waterfall</span><h2 id="lab-h2">Over budget. But whose fault is it?</h2><p>The budget was 1,000 units at €10,000. Move the actual price and quantity. The chart splits the gap in two: what the market did, and what the team did.</p>
+      <p class="lab-dl"><a class="lk" href="/downloads/price-quantity-model.xlsx" download>Download the Excel model ↓</a><span>Live formulas, your own numbers in the blue cells.</span></p></div>
+    <div class="lab-b">
+      <svg id="lab-wf" class="lab-wf" viewBox="0 0 560 270" role="img" aria-label="Waterfall chart"></svg>
+      <div class="lab-r"><label for="lab-ap">Actual price</label><input id="lab-ap" type="range" min="6000" max="20000" step="500" value="14000"/><output id="lab-ap-o" for="lab-ap"></output></div>
+      <div class="lab-r"><label for="lab-aq">Actual quantity</label><input id="lab-aq" type="range" min="600" max="1400" step="50" value="900"/><output id="lab-aq-o" for="lab-aq"></output></div>
+      <details class="lab-how"><summary>How is this calculated?</summary><p>Price effect = (actual price − budget price) × actual quantity. Quantity effect = (actual quantity − budget quantity) × budget price. The two always add up to the total gap. Illustrative numbers, not from any company.</p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="guess" aria-labelledby="lab-h3">
+    <div class="lab-t"><span class="mono">03 · Guess first, then look</span><h2 id="lab-h3">How many CFOs really cut jobs because of AI?</h2><p>Two years earlier, 57% of finance leaders expected AI to mean fewer finance roles. How many say they have actually cut roles because of it?</p></div>
+    <div class="lab-b">
+      <div class="lab-r"><label for="lab-g">Your guess</label><input id="lab-g" type="range" min="0" max="100" step="1" value="40"/><output id="lab-g-o" for="lab-g"></output></div>
+      <div class="lab-bars">
+        <div><span>Expected</span><i><b style="width:57%"></b></i><em class="mono">57%</em></div>
+        <div><span>Your guess</span><i><b id="lab-gb" class="me" style="width:40%"></b></i><em class="mono" id="lab-gv">40%</em></div>
+        <div><span>Actual</span><i><b id="lab-rb" class="hot" style="width:0"></b></i><em class="mono" id="lab-rv">?</em></div>
+      </div>
+      <button class="btn" id="lab-go" type="button"><span>Show the answer</span></button>
+      <p class="lab-msg" id="lab-msg" aria-live="polite" aria-atomic="true"></p>
+      <details class="lab-how"><summary>How is this calculated?</summary><p>Datarails survey of 270 US finance leaders at companies with more than 1,000 employees, reported by the Journal of Accountancy on October 22, 2026. Another 9% froze hiring and 7% added jobs. Datarails sells software to finance teams, so read it as a vendor survey. <a href="https://www.journalofaccountancy.com/news/2026/oct/ai-is-reshaping-finance-jobs-rather-than-eliminating-them-survey-finds/" target="_blank" rel="noopener">Source: Journal of Accountancy</a></p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="cost" aria-labelledby="lab-h4">
+    <div class="lab-t"><span class="mono">04 · Treemap</span><h2 id="lab-h4">Where does the money in an AI data center go?</h2><p>Yearly cost of a one-gigawatt AI data center, by item. The bigger the box, the bigger the bill. Pick a box to read it.</p></div>
+    <div class="lab-b">
+      <div id="lab-tm" class="lab-tm" role="group" aria-label="Yearly cost by item"></div>
+      <p class="lab-big sm" aria-live="polite" aria-atomic="true"><b id="lab-tv">$5.0B</b><span id="lab-tt"></span></p>
+      <details class="lab-how"><summary>How is this calculated?</summary><p>Epoch AI cost model for a typical 1 GW site owned by a US cloud company, published May 14, 2026 (CC BY 4.0). Up-front spending is spread over asset life: 5 years for IT equipment, 14 years for the facility. “Other” is my grouping of land, utility works and water. It is a stylized model, not one specific site. <a href="https://epoch.ai/data-insights/ai-datacenter-cost-breakdown" target="_blank" rel="noopener">Source: Epoch AI</a></p></details>
+    </div>
+  </section>
+  <p class="lab-note">These are teaching models, not investment or legal advice. NoCashFlow is a personal, independent project and is not affiliated with any employer, past or present.</p>
+</div>

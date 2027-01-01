@@ -31,7 +31,7 @@
 <meta name="theme-color" content="#ECEAE3"/>
 <script>(function(){var d=document.documentElement;try{var q=new URLSearchParams(location.search).get('theme');if(q==='dark'||q==='light'){try{localStorage.setItem('ncf_theme',q);}catch(e){}}var t=null;try{t=localStorage.getItem('ncf_theme');}catch(e){}if(!t){var h=new Date().getHours();t=(h>=21||h<7)?'dark':'light';}if(t==='dark')d.setAttribute('data-theme','dark');}catch(e){}})();</script>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="/liquid.css?v=12"/>
+<link rel="stylesheet" href="/liquid.css?v=13"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "NoCashFlow", "url": "https://nocashflow.net", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "NoCashFlow", "url": "https://nocashflow.net"}}</script>
 <link rel="stylesheet" href="/finance-eng.css?v=mx1"/>
 </head>
@@ -77,13 +77,13 @@
 
 <div class="lq-tape mono" role="region" aria-label="Market board">
   <span class="lq-tape-k"><b class="dot"></b>Market board</span>
-  <span class="lq-tape-i"><b>S&amp;P 500</b><span data-px="spx">7,431</span><span class="c up" data-chg="spx">+0.71%</span></span>
-  <span class="lq-tape-i"><b>Gold</b><span data-px="gold">$3601</span><span class="c dn" data-chg="gold">-1.26%</span></span>
-  <span class="lq-tape-i"><b>US 10Y</b><span data-px="us10y">5.02%</span><span class="c dn" data-chg="us10y">-0.20%</span></span>
-  <span class="lq-tape-i"><b>DXY</b><span data-px="dxy">106.44</span><span class="c up" data-chg="dxy">+0.36%</span></span>
-  <span class="lq-tape-i"><b>VIX</b><span data-px="vix">16.99</span><span class="c dn" data-chg="vix">+14.64%</span></span>
-  <span class="lq-tape-i"><b>Brent</b><span data-px="brent">$88.8</span><span class="c dn" data-chg="brent">-2.21%</span></span>
-  <span class="lq-tape-i"><b>EUR/USD</b><span data-px="eurusd">1.0676</span><span class="c up" data-chg="eurusd">+0.01%</span></span>
+  <span class="lq-tape-i"><b>S&amp;P 500</b><span data-px="spx">7,266</span><span class="c dn" data-chg="spx">-0.90%</span></span>
+  <span class="lq-tape-i"><b>Gold</b><span data-px="gold">$3597</span><span class="c up" data-chg="gold">+1.79%</span></span>
+  <span class="lq-tape-i"><b>US 10Y</b><span data-px="us10y">5.20%</span><span class="c up" data-chg="us10y">+2.85%</span></span>
+  <span class="lq-tape-i"><b>DXY</b><span data-px="dxy">107.44</span><span class="c up" data-chg="dxy">+0.41%</span></span>
+  <span class="lq-tape-i"><b>VIX</b><span data-px="vix">17.69</span><span class="c dn" data-chg="vix">+5.17%</span></span>
+  <span class="lq-tape-i"><b>Brent</b><span data-px="brent">$90.3</span><span class="c up" data-chg="brent">+3.79%</span></span>
+  <span class="lq-tape-i"><b>EUR/USD</b><span data-px="eurusd">1.0552</span><span class="c dn" data-chg="eurusd">-0.43%</span></span>
 </div>
 
 <section class="fe-page">
@@ -135,6 +135,14 @@
     <div class="ihead"><h2>Index</h2></div>
 
     <article class="fe-entry">
+      <a class="fe-link" href="/lab.html">
+        <span class="fe-cat">Interactive · Jan 1, 2027</span>
+        <h3>Numbers Lab<span class="en">four small models you can move</span></h3>
+        <p>What waiting for power costs, who caused the budget gap, and where the money in a data center goes. With an Excel model to download.</p>
+      </a>
+    </article>
+
+    <article class="fe-entry">
       <a class="fe-link" href="/finance-engineering/zero-fabricated-data.html">
         <span class="fe-cat">Teardown · Aug 9, 2026</span>
         <h3>Zero Fabricated Data — Except the Ones I Wrote Myself<span class="en">Stock Analyzer teardown</span></h3>
@@ -169,15 +177,16 @@
 
   <!-- TOOLING RADAR -->
   <div class="fe-radar">
-    <h2><svg class="fe-sweep" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><line class="arm" x1="10" y1="10" x2="10" y2="2.5"/></svg>Tooling Radar — June 2026</h2>
+    <h2><svg class="fe-sweep" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><line class="arm" x1="10" y1="10" x2="10" y2="2.5"/></svg>Tooling Radar — January 2027</h2>
     <p class="sub">Finance is the next stage for generative AI. Below is a vendor-neutral frame: where each player sits in finance.</p>
     <table class="fe-board">
       <thead><tr><th>Player</th><th>What the finance side ships</th><th>Where it's strong</th></tr></thead>
       <tbody>
-        <tr><td>Claude<span class="meta">Anthropic</span></td><td>Claude for Financial Services: 10 ready finance-agent templates (pitchbook, KYC, month-end close), MS365 add-ins (Excel/PPT/Word), a Moody's native MCP app.</td><td>Agent architecture (skill/connector/subagent), long-document and model work, auditability. Leads the Vals AI Finance Agent benchmark.</td></tr>
-        <tr><td>Gemini Enterprise<span class="meta">Google</span></td><td>Financial-analysis templates in Agent Garden, Gemini in Sheets, partner agents (Kensho/S&amp;P, AutoCIO, Obin, Genpact).</td><td>Low-friction inside Workspace/Sheets, large-document summarization, governance and ecosystem integration.</td></tr>
-        <tr><td>OpenAI<span class="meta">Workspace agents</span></td><td>Token-based workspace agents, fast prototyping, a clean API.</td><td>Customer-facing flows, quick pilots, strong on complex financial modeling.</td></tr>
-        <tr><td>Specialist agents<span class="meta">Niche</span></td><td>Kensho/S&amp;P data retrieval, AutoCIO portfolios, Obin private markets, Moody's credit/risk.</td><td>Data-adjacent, going deep on a single vertical; the layer that feeds the general model through a connector.</td></tr>
+        <tr><td>Claude<span class="meta">Anthropic</span></td><td>Ten finance agent templates since May 2026, including month-end close, ledger reconciliation and statement review. Add-ins for Excel, PowerPoint and Word. <a href="https://www.anthropic.com/news/finance-agents" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Source</a></td><td>Multi-step agent work. Claude Fable 5.2 leads Finance Agent v2.1 at 69.5% (Dec 11, 2026). <a href="https://www.vals.ai/content/best-ai-for-finance" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Vals AI</a></td></tr>
+        <tr><td>Gemini Enterprise<span class="meta">Google</span></td><td>Gemini Enterprise for Financial Services, announced August 25, 2026 as a preview. A research agent with 50+ skills, connected to Workspace and Microsoft 365. <a href="https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-for-financial-services" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Source</a></td><td>Breadth. Gemini 4 Neon leads the combined Vals Finance Index (agent, Excel modeling, tax) at 68.3% (Dec 12, 2026). <a href="https://www.vals.ai/content/best-ai-for-finance" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Vals AI</a></td></tr>
+        <tr><td>ChatGPT<span class="meta">OpenAI</span></td><td>ChatGPT inside Excel and Google Sheets, available on all plans since May 2026. Builds and updates models with normal formulas. <a href="https://openai.com/index/chatgpt-for-excel/" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Source</a></td><td>Easy start: it works in the spreadsheet the team already has open.</td></tr>
+        <tr><td>Microsoft 365 Copilot<span class="meta">Microsoft</span></td><td>Accounting features in Excel, rolled out from November 13, 2026: reconciliation, draft journal entries, variance analysis and an optional audit trail. <a href="https://mc.merill.net/message/MC1536053" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Source</a></td><td>Closest to a controller’s monthly work, if the company already pays for Copilot.</td></tr>
+        <tr><td>Specialist agents<span class="meta">Niche</span></td><td>S&amp;P Global, Moody’s, FactSet and similar data providers, mostly reached through connectors.</td><td>Licensed data. They feed the general model with numbers you can trace.</td></tr>
       </tbody>
     </table>
     <div class="fe-note"><b>The rule that cuts across:</b> no serious finance agent executes a trade or writes to the ledger. Every output is a draft and needs a licensed human's signature. MNPI policy, AICPA/SEC guidance and human-in-the-loop are the default ground under every piece here.</div>
@@ -198,11 +207,12 @@
   <div class="lq-fgrid">
     <div class="lq-fbrand">
       <p>Finance engineering, costs and markets, by a finance controller. Sourced data, no fabrication.</p>
-      <div class="mood-line"><span class="mood-dot"></span>Today the market is calm — VIX 17.0.</div>
+      <div class="mood-line"><span class="mood-dot"></span>Today the market is calm — VIX 17.7.</div>
     </div>
     <div class="lq-fcol"><h2 class="mono">Pages</h2><ul>
       <li><a href="/">Home</a></li>
       <li><a href="/finance-engineering.html">Finance Engineering</a></li>
+      <li><a href="/lab.html">Numbers Lab</a></li>
       <li><a href="/articles.html">Articles</a></li>
       <li><a href="/macro.html">Macro</a></li>
       <li><a href="/now/">Live Indicators</a></li>
@@ -223,14 +233,14 @@
   </div>
   <div class="wm rv" aria-hidden="true"><span style="--i:0">N</span><span style="--i:1">O</span><span style="--i:2" class=s>/</span><span style="--i:3">C</span><span style="--i:4">A</span><span style="--i:5">S</span><span style="--i:6">H</span><span style="--i:7">F</span><span style="--i:8">L</span><span style="--i:9">O</span><span style="--i:10">W</span></div>
   <div class="foot mono">
-    <span>© <span data-year>2026</span> NoCashFlow.net · Barcelona · This site is for information only and does not provide investment advice.</span>
+    <span>© <span data-year>2026</span> NoCashFlow.net · Barcelona · For information only, not investment advice. A personal, independent project, not affiliated with any employer.</span>
     <span><a href="/privacy.html">Privacy</a> · <a href="/legal.html">Legal Notice</a> · <a href="/disclaimer.html">Disclaimer</a></span>
   </div>
 </footer>
 
-<script src="/app.js?v=lq12"></script>
+<script src="/app.js?v=lq13"></script>
 <script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','eurusd'] });</script>
 <script>document.querySelectorAll('[data-set-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('ncf_lang',a.getAttribute('data-set-lang'));}catch(e){}});});</script>
-<script src="/liquid.js?v=12"></script>
+<script src="/liquid.js?v=13"></script>
 </body>
 </html>

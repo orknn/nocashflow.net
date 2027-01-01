@@ -47,6 +47,14 @@
     <div class="ihead"><h2>Index</h2></div>
 
     <article class="fe-entry">
+      <a class="fe-link" href="/lab.html">
+        <span class="fe-cat">Interactive · Jan 1, 2027</span>
+        <h3>Numbers Lab<span class="en">four small models you can move</span></h3>
+        <p>What waiting for power costs, who caused the budget gap, and where the money in a data center goes. With an Excel model to download.</p>
+      </a>
+    </article>
+
+    <article class="fe-entry">
       <a class="fe-link" href="/finance-engineering/zero-fabricated-data.html">
         <span class="fe-cat">Teardown · Aug 9, 2026</span>
         <h3>Zero Fabricated Data — Except the Ones I Wrote Myself<span class="en">Stock Analyzer teardown</span></h3>
@@ -81,15 +89,16 @@
 
   <!-- TOOLING RADAR -->
   <div class="fe-radar">
-    <h2><svg class="fe-sweep" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><line class="arm" x1="10" y1="10" x2="10" y2="2.5"/></svg>Tooling Radar — June 2026</h2>
+    <h2><svg class="fe-sweep" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><line class="arm" x1="10" y1="10" x2="10" y2="2.5"/></svg>Tooling Radar — January 2027</h2>
     <p class="sub">Finance is the next stage for generative AI. Below is a vendor-neutral frame: where each player sits in finance.</p>
     <table class="fe-board">
       <thead><tr><th>Player</th><th>What the finance side ships</th><th>Where it's strong</th></tr></thead>
       <tbody>
-        <tr><td>Claude<span class="meta">Anthropic</span></td><td>Claude for Financial Services: 10 ready finance-agent templates (pitchbook, KYC, month-end close), MS365 add-ins (Excel/PPT/Word), a Moody's native MCP app.</td><td>Agent architecture (skill/connector/subagent), long-document and model work, auditability. Leads the Vals AI Finance Agent benchmark.</td></tr>
-        <tr><td>Gemini Enterprise<span class="meta">Google</span></td><td>Financial-analysis templates in Agent Garden, Gemini in Sheets, partner agents (Kensho/S&amp;P, AutoCIO, Obin, Genpact).</td><td>Low-friction inside Workspace/Sheets, large-document summarization, governance and ecosystem integration.</td></tr>
-        <tr><td>OpenAI<span class="meta">Workspace agents</span></td><td>Token-based workspace agents, fast prototyping, a clean API.</td><td>Customer-facing flows, quick pilots, strong on complex financial modeling.</td></tr>
-        <tr><td>Specialist agents<span class="meta">Niche</span></td><td>Kensho/S&amp;P data retrieval, AutoCIO portfolios, Obin private markets, Moody's credit/risk.</td><td>Data-adjacent, going deep on a single vertical; the layer that feeds the general model through a connector.</td></tr>
+        <tr><td>Claude<span class="meta">Anthropic</span></td><td>Ten finance agent templates since May 2026, including month-end close, ledger reconciliation and statement review. Add-ins for Excel, PowerPoint and Word. <a href="https://www.anthropic.com/news/finance-agents" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Source</a></td><td>Multi-step agent work. Claude Fable 5.2 leads Finance Agent v2.1 at 69.5% (Dec 11, 2026). <a href="https://www.vals.ai/content/best-ai-for-finance" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Vals AI</a></td></tr>
+        <tr><td>Gemini Enterprise<span class="meta">Google</span></td><td>Gemini Enterprise for Financial Services, announced August 25, 2026 as a preview. A research agent with 50+ skills, connected to Workspace and Microsoft 365. <a href="https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-for-financial-services" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Source</a></td><td>Breadth. Gemini 4 Neon leads the combined Vals Finance Index (agent, Excel modeling, tax) at 68.3% (Dec 12, 2026). <a href="https://www.vals.ai/content/best-ai-for-finance" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Vals AI</a></td></tr>
+        <tr><td>ChatGPT<span class="meta">OpenAI</span></td><td>ChatGPT inside Excel and Google Sheets, available on all plans since May 2026. Builds and updates models with normal formulas. <a href="https://openai.com/index/chatgpt-for-excel/" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Source</a></td><td>Easy start: it works in the spreadsheet the team already has open.</td></tr>
+        <tr><td>Microsoft 365 Copilot<span class="meta">Microsoft</span></td><td>Accounting features in Excel, rolled out from November 13, 2026: reconciliation, draft journal entries, variance analysis and an optional audit trail. <a href="https://mc.merill.net/message/MC1536053" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Source</a></td><td>Closest to a controller’s monthly work, if the company already pays for Copilot.</td></tr>
+        <tr><td>Specialist agents<span class="meta">Niche</span></td><td>S&amp;P Global, Moody’s, FactSet and similar data providers, mostly reached through connectors.</td><td>Licensed data. They feed the general model with numbers you can trace.</td></tr>
       </tbody>
     </table>
     <div class="fe-note"><b>The rule that cuts across:</b> no serious finance agent executes a trade or writes to the ledger. Every output is a draft and needs a licensed human's signature. MNPI policy, AICPA/SEC guidance and human-in-the-loop are the default ground under every piece here.</div>

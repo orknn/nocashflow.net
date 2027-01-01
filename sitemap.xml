@@ -97,6 +97,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/finance-engineering.html"/>
   </url>
   <url>
+    <loc>https://nocashflow.net/lab.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/lab.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/laboratuvar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/lab.html"/>
+  </url>
+  <url>
+    <loc>https://nocashflow.net/tr/laboratuvar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/lab.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/laboratuvar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nocashflow.net/lab.html"/>
+  </url>
+  <url>
     <loc>https://nocashflow.net/disclaimer.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nocashflow.net/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/disclaimer.html"/>

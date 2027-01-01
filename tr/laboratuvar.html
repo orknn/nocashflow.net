@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"/>
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rakam Laboratuvarı — NoCashFlow | Etkileşimli finans modelleri</title>
+<meta name="description" content="Bir kontrolörden etkileşimli finans modelleri: elektriği beklemenin maliyeti, fiyat ve miktar sapması, data center'da paranın gittiği yer. Excel dosyasıyla."/>
+<meta name="robots" content="max-image-preview:large"/>
+<link rel="canonical" href="https://nocashflow.net/tr/laboratuvar.html"/>
+<link rel="alternate" hreflang="en" href="https://nocashflow.net/lab.html"/>
+<link rel="alternate" hreflang="tr" href="https://nocashflow.net/tr/laboratuvar.html"/>
+<link rel="alternate" hreflang="x-default" href="https://nocashflow.net/lab.html"/>
+<meta property="og:title" content="Rakam Laboratuvarı — NoCashFlow | Etkileşimli finans modelleri"/>
+<meta property="og:description" content="Bir kontrolörden etkileşimli finans modelleri: elektriği beklemenin maliyeti, fiyat ve miktar sapması, data center'da paranın gittiği yer. Excel dosyasıyla."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://nocashflow.net/tr/laboratuvar.html"/>
+<meta property="og:image" content="https://nocashflow.net/og.png"/>
+<meta property="og:site_name" content="NoCashFlow"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://nocashflow.net/og.png"/>
+<meta name="twitter:site" content="@No_CashFlow"/>
+<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=4"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=4"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4"/>
+<link rel="shortcut icon" href="/favicon.ico?v=4"/>
+<link rel="alternate" type="application/rss+xml" title="NoCashFlow" href="/feed-tr.xml"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<meta name="theme-color" content="#ECEAE3"/>
+<script>(function(){var d=document.documentElement;try{var q=new URLSearchParams(location.search).get('theme');if(q==='dark'||q==='light'){try{localStorage.setItem('ncf_theme',q);}catch(e){}}var t=null;try{t=localStorage.getItem('ncf_theme');}catch(e){}if(!t){var h=new Date().getHours();t=(h>=21||h<7)?'dark':'light';}if(t==='dark')d.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/liquid.css?v=13"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "NoCashFlow", "url": "https://nocashflow.net", "inLanguage": "tr", "publisher": {"@type": "Organization", "name": "NoCashFlow", "url": "https://nocashflow.net"}}</script>
+<link rel="stylesheet" href="/lab.css?v=1"/>
+<script>(function(){try{var q=new URLSearchParams(location.search).get('lang');if(q==='en'){try{localStorage.setItem('ncf_lang','en');}catch(e){}location.replace('/');return;}if(q==='tr'){try{localStorage.setItem('ncf_lang','tr');}catch(e){}return;}var p=null;try{p=localStorage.getItem('ncf_lang');}catch(e){}if(p==='en'){location.replace('/');return;}}catch(e){}})();</script>
+</head>
+<body data-mood="calm" class="lq">
+
+<div class="progress" aria-hidden="true"></div>
+
+
+<!-- NAV -->
+<nav class="nav" aria-label="Ana menü">
+  <a class="logo" href="/tr/" aria-label="NO/CASHFLOW — Ana Sayfa"><svg class="mark" viewBox="0 12 64 40" aria-hidden="true" focusable="false"><path d="M6.00 32.00L6.50 30.30L7.00 28.73L7.50 27.29L8.00 26.01L8.50 24.88L9.00 23.93L9.50 23.14L10.00 22.52L10.50 22.08L11.00 21.80L11.50 21.68L12.00 21.71L12.50 21.89L13.00 22.20L13.50 22.64L14.00 23.18L14.50 23.81L15.00 24.52L15.50 25.29L16.00 26.12L16.50 26.98L17.00 27.86L17.50 28.74L18.00 29.62L18.50 30.48L19.00 31.31L19.50 32.10L20.00 32.83L20.50 33.51L21.00 34.13L21.50 34.68L22.00 35.15L22.50 35.55L23.00 35.87L23.50 36.12L24.00 36.29L24.50 36.38L25.00 36.41L25.50 36.37L26.00 36.26L26.50 36.11L27.00 35.90L27.50 35.64L28.00 35.36L28.50 35.04L29.00 34.70L29.50 34.34L30.00 33.98L30.50 33.61L31.00 33.24L31.50 32.89L32.00 32.55L32.50 32.23L33.00 31.93L33.50 31.66L34.00 31.41L34.50 31.20L35.00 31.02L35.50 30.87L36.00 30.75L36.50 30.67L37.00 30.62L37.50 30.60L38.00 30.60L38.50 30.63L39.00 30.68L39.50 30.75L40.00 30.84L40.50 30.93L41.00 31.04L41.50 31.15L42.00 31.27L42.50 31.38L43.00 31.49L43.50 31.60L44.00 31.70L44.50 31.79L45.00 31.86L45.50 31.93L46.00 31.98L46.50 32.01L47.00 32.03L47.50 32.04L48.00 32.04L48.50 32.03L49.00 32.00L55.0 32.0" fill="none" stroke="currentColor" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><circle class="dot" cx="55.0" cy="32.0" r="6.4" fill="#FF4B26"/></svg><span>NO<i>/</i>CASHFLOW</span></a>
+  <div class="nav-links">
+    <a href="/tr/finance-engineering.html" aria-current="page"><span>Finance Engineering</span></a>
+    <a href="/tr/yazilar.html"><span>Yazılar</span></a>
+    <a href="/tr/macro.html"><span>Makro</span></a>
+    <a href="/tr/takvim.html"><span>Takvim</span></a>
+    <a href="/tr/hakkinda.html"><span>Hakkında</span></a>
+  </div>
+  <span class="clock mono" data-lq-clock>—</span>
+  <a class="nav-lang mono" href="/lab.html" data-set-lang="en" aria-label="EN — Switch to English">EN</a>
+  <button class="nav-theme" type="button" data-theme-toggle aria-label="After Hours" title="After Hours"><i aria-hidden="true"></i></button>
+  <a class="btn" href="/tr/bulletin_page.html" data-magnet><span>Abone Ol</span><span class="ar" aria-hidden="true">→</span></a>
+  <button class="nav-menu mono" type="button" aria-expanded="false" aria-controls="lq-menu" data-open="Menü" data-close="Kapat">Menü</button>
+</nav>
+<div class="lq-menu" id="lq-menu" hidden>
+  <nav aria-label="Ana menü">
+    <ol>
+      <li><a href="/tr/" style="--i:0"><span class="n mono">01</span><span class="t">Ana Sayfa</span></a></li>
+      <li><a href="/tr/finance-engineering.html" aria-current="page" style="--i:1"><span class="n mono">02</span><span class="t">Finance Engineering</span></a></li>
+      <li><a href="/tr/yazilar.html" style="--i:2"><span class="n mono">03</span><span class="t">Yazılar</span></a></li>
+      <li><a href="/tr/macro.html" style="--i:3"><span class="n mono">04</span><span class="t">Makro</span></a></li>
+      <li><a href="/tr/takvim.html" style="--i:4"><span class="n mono">05</span><span class="t">Takvim</span></a></li>
+      <li><a href="/tr/hakkinda.html" style="--i:5"><span class="n mono">06</span><span class="t">Hakkında</span></a></li>
+    </ol>
+  </nav>
+  <div class="lq-menu-foot mono">
+    <a href="/lab.html" data-set-lang="en" aria-label="EN — Switch to English" lang="en">English →</a>
+    <span data-lq-clock>—</span>
+  </div>
+</div>
+
+
+
+<div class="lq-tape mono" role="region" aria-label="Piyasa panosu">
+  <span class="lq-tape-k"><b class="dot"></b>Piyasa panosu</span>
+  <span class="lq-tape-i"><b>S&amp;P 500</b><span data-px="spx">7.266</span><span class="c dn" data-chg="spx">-%0,90</span></span>
+  <span class="lq-tape-i"><b>Gold</b><span data-px="gold">$3597</span><span class="c up" data-chg="gold">+%1,79</span></span>
+  <span class="lq-tape-i"><b>US 10Y</b><span data-px="us10y">%5,20</span><span class="c up" data-chg="us10y">+%2,85</span></span>
+  <span class="lq-tape-i"><b>DXY</b><span data-px="dxy">107,44</span><span class="c up" data-chg="dxy">+%0,41</span></span>
+  <span class="lq-tape-i"><b>VIX</b><span data-px="vix">17,69</span><span class="c dn" data-chg="vix">+%5,17</span></span>
+  <span class="lq-tape-i"><b>Brent</b><span data-px="brent">$90,3</span><span class="c up" data-chg="brent">+%3,79</span></span>
+  <span class="lq-tape-i"><b>EUR/USD</b><span data-px="eurusd">1,0552</span><span class="c dn" data-chg="eurusd">-%0,43</span></span>
+</div>
+
+<header class="p-hero rv" data-rv-now>
+  <div class="p-meta mono fade"><span><b>Finance Engineering</b></span></div>
+  <h1 class="p-title"><span class="ln"><span>Rakam <em>Laboratuvarı</em></span></span></h1>
+  <div class="p-sub"><p class="p-dek fade" style="--i:4">Elinle oynayabileceğin küçük modeller. Bir girdiyi değiştir, maliyete ne yaptığını gör. Her varsayım grafiğin altında yazıyor.</p><div class="p-aside mono fade" style="--i:5"><span class="muted">Güncelleme: 1 Ocak 2027</span></div></div>
+</header>
+
+<div class="lab" data-lab="{&quot;unit_mo&quot;: &quot;ay&quot;, &quot;near&quot;: &quot;Çok yaklaştın.&quot;, &quot;far&quot;: &quot;{n} puan uzaktaydın.&quot;, &quot;ans&quot;: &quot;Gerçek: %3.&quot;, &quot;items&quot;: [&quot;Sunucular&quot;, &quot;Tesis&quot;, &quot;Ağ&quot;, &quot;Enerji&quot;, &quot;Vergiler&quot;, &quot;Bakım&quot;, &quot;Personel&quot;, &quot;Diğer&quot;], &quot;yr&quot;: &quot;yılda&quot;, &quot;share&quot;: &quot;toplam içindeki payı&quot;, &quot;b&quot;: &quot;Bütçe&quot;, &quot;pr&quot;: &quot;Fiyat&quot;, &quot;qt&quot;: &quot;Miktar&quot;, &quot;ac&quot;: &quot;Gerçekleşen&quot;, &quot;chartaria&quot;: &quot;Şelale grafiği&quot;, &quot;treearia&quot;: &quot;Kalem bazında yıllık maliyet&quot;}">
+  <section class="lab-c" id="wait" aria-labelledby="lab-h1">
+    <div class="lab-t"><span class="mono">01 · Senaryo sürgüsü</span><h2 id="lab-h1">Elektriği beklemenin faturası ne?</h2><p>Bir data center yarısına kadar yapılmış olabilir. Şebeke bağlantısı gecikirse yine de gelir getirmez. Harcanmış para ise maliyet yazmaya devam eder.</p></div>
+    <div class="lab-b">
+      <div class="lab-r"><label for="lab-mw">Tesis gücü</label><input id="lab-mw" type="range" min="10" max="200" step="10" value="60"/><output id="lab-mw-o" for="lab-mw"></output></div>
+      <div class="lab-r"><label for="lab-mo">Gecikme</label><input id="lab-mo" type="range" min="0" max="36" step="1" value="12"/><output id="lab-mo-o" for="lab-mo"></output></div>
+      <p class="lab-big" aria-live="polite" aria-atomic="true"><b id="lab-cost">27,2</b><span>milyon $ finansman maliyeti</span></p>
+      <p class="lab-sm mono"><span>her ay gecikme için: <b id="lab-pm">2,3</b></span><span>Harcanmış para: <b id="lab-sp">341</b></span></p>
+      <details class="lab-how"><summary>Nasıl hesaplandı?</summary><p>Finansman maliyeti = güç × watt başına inşaat maliyeti × harcanmış pay × sermaye maliyeti × ay ÷ 12. İnşaat maliyeti watt başına 11,35 $: Turner &amp; Townsend Data Centre Construction Cost Index’in Madrid rakamı (26 Ekim 2026). Paranın %50’sinin harcanmış olması ve yıllık %8 sermaye maliyeti benim varsayımım. Basit faiz; kaçan kira ve çipler dahil değil. <a href="https://www.turnerandtownsend.com/news/surging-demand-for-ai-drives-race-to-deliver-data-centre-mega-projects/" target="_blank" rel="noopener">Kaynak: Turner &amp; Townsend</a></p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="variance" aria-labelledby="lab-h2">
+    <div class="lab-t"><span class="mono">02 · Fiyat ve miktar şelalesi</span><h2 id="lab-h2">Bütçe aşıldı. Peki kimin yüzünden?</h2><p>Bütçe 1.000 adet ve tanesi 10.000 € idi. Gerçekleşen fiyatı ve miktarı değiştir. Grafik farkı ikiye ayırır: piyasanın yaptığı ve ekibin yaptığı.</p>
+      <p class="lab-dl"><a class="lk" href="/downloads/fiyat-miktar-modeli.xlsx" download>Excel modelini indir ↓</a><span>Formüller açık. Kendi rakamlarını mavi hücrelere yaz.</span></p></div>
+    <div class="lab-b">
+      <svg id="lab-wf" class="lab-wf" viewBox="0 0 560 270" role="img" aria-label="Şelale grafiği"></svg>
+      <div class="lab-r"><label for="lab-ap">Gerçekleşen fiyat</label><input id="lab-ap" type="range" min="6000" max="20000" step="500" value="14000"/><output id="lab-ap-o" for="lab-ap"></output></div>
+      <div class="lab-r"><label for="lab-aq">Gerçekleşen miktar</label><input id="lab-aq" type="range" min="600" max="1400" step="50" value="900"/><output id="lab-aq-o" for="lab-aq"></output></div>
+      <details class="lab-how"><summary>Nasıl hesaplandı?</summary><p>Fiyat etkisi = (gerçekleşen fiyat − bütçe fiyatı) × gerçekleşen miktar. Miktar etkisi = (gerçekleşen miktar − bütçe miktarı) × bütçe fiyatı. İkisinin toplamı her zaman toplam farkı verir. Rakamlar örnektir, bir şirkete ait değildir.</p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="guess" aria-labelledby="lab-h3">
+    <div class="lab-t"><span class="mono">03 · Önce tahmin et, sonra gör</span><h2 id="lab-h3">Kaç CFO gerçekten AI yüzünden kadro azalttı?</h2><p>İki yıl önce finans yöneticilerinin %57’si AI’ın finans kadrolarını azaltacağını düşünüyordu. Bugün bu yüzden gerçekten kadro azalttığını söyleyenler sence yüzde kaç?</p></div>
+    <div class="lab-b">
+      <div class="lab-r"><label for="lab-g">Tahminin</label><input id="lab-g" type="range" min="0" max="100" step="1" value="40"/><output id="lab-g-o" for="lab-g"></output></div>
+      <div class="lab-bars">
+        <div><span>Beklenti</span><i><b style="width:57%"></b></i><em class="mono">%57</em></div>
+        <div><span>Tahminin</span><i><b id="lab-gb" class="me" style="width:40%"></b></i><em class="mono" id="lab-gv">%40</em></div>
+        <div><span>Gerçek</span><i><b id="lab-rb" class="hot" style="width:0"></b></i><em class="mono" id="lab-rv">?</em></div>
+      </div>
+      <button class="btn" id="lab-go" type="button"><span>Cevabı göster</span></button>
+      <p class="lab-msg" id="lab-msg" aria-live="polite" aria-atomic="true"></p>
+      <details class="lab-how"><summary>Nasıl hesaplandı?</summary><p>Datarails’in, binden fazla çalışanı olan ABD şirketlerinde 270 finans yöneticisiyle yaptığı anket. Journal of Accountancy, 22 Ekim 2026. %9 işe alımı durdurmuş, %7 yeni kadro açmış. Datarails finans ekiplerine yazılım satıyor, bunu akılda tutmak lazım. <a href="https://www.journalofaccountancy.com/news/2026/oct/ai-is-reshaping-finance-jobs-rather-than-eliminating-them-survey-finds/" target="_blank" rel="noopener">Kaynak: Journal of Accountancy</a></p></details>
+    </div>
+  </section>
+
+  <section class="lab-c" id="cost" aria-labelledby="lab-h4">
+    <div class="lab-t"><span class="mono">04 · Treemap</span><h2 id="lab-h4">Bir AI data center’da para nereye gidiyor?</h2><p>Bir gigavatlık AI data center’ın yıllık maliyeti, kalem kalem. Kutu büyüdükçe fatura büyüyor. Okumak için bir kutu seç.</p></div>
+    <div class="lab-b">
+      <div id="lab-tm" class="lab-tm" role="group" aria-label="Kalem bazında yıllık maliyet"></div>
+      <p class="lab-big sm" aria-live="polite" aria-atomic="true"><b id="lab-tv">5,0 milyar $</b><span id="lab-tt"></span></p>
+      <details class="lab-how"><summary>Nasıl hesaplandı?</summary><p>Epoch AI’ın, ABD’li bir bulut şirketine ait tipik 1 GW’lık tesis için maliyet modeli, 14 Mayıs 2026 (CC BY 4.0). Baştaki yatırım varlık ömrüne yayılmış: BT ekipmanı için 5 yıl, bina için 14 yıl. “Diğer” kalemi arazi, altyapı bağlantısı ve suyu topladığım gruptur. Genelleştirilmiş bir model, belirli bir tesis değil. <a href="https://epoch.ai/data-insights/ai-datacenter-cost-breakdown" target="_blank" rel="noopener">Kaynak: Epoch AI</a></p></details>
+    </div>
+  </section>
+  <p class="lab-note">Bunlar öğretici modeller, yatırım ya da hukuk tavsiyesi değil. NoCashFlow kişisel ve bağımsız bir projedir. Geçmişteki ya da bugünkü hiçbir işverenle bağlantısı yoktur.</p>
+</div>
+
+<!-- FOOTER -->
+<footer class="lq-foot">
+  <div class="lq-fgrid">
+    <div class="lq-fbrand">
+      <p>Bir finansal kontrolörden finance engineering, maliyet ve piyasalar. Kaynaklı veri, uydurma yok.</p>
+      <div class="mood-line"><span class="mood-dot"></span>Bugün piyasa sakin — VIX 17,7.</div>
+    </div>
+    <div class="lq-fcol"><h2 class="mono">Sayfalar</h2><ul>
+      <li><a href="/tr/">Ana Sayfa</a></li>
+      <li><a href="/tr/finance-engineering.html">Finance Engineering</a></li>
+      <li><a href="/tr/laboratuvar.html">Rakam Laboratuvarı</a></li>
+      <li><a href="/tr/yazilar.html">Yazılar</a></li>
+      <li><a href="/tr/macro.html">Makro</a></li>
+      <li><a href="/tr/simdi/">Canlı Göstergeler</a></li>
+      <li><a href="/tr/takvim.html">Ekonomik Takvim</a></li>
+    </ul></div>
+    <div class="lq-fcol"><h2 class="mono">İçerik</h2><ul>
+      <li><a href="/tr/bulletin_page.html">Bülten</a></li>
+      <li><a href="/tr/arsiv.html">Arşiv</a></li>
+      <li><a href="/tr/hakkinda.html">Hakkında</a></li>
+      <li><a href="/tr/sozluk.html">Sözlük</a></li>
+    </ul></div>
+    <div class="lq-fcol"><h2 class="mono">Sosyal</h2><ul>
+      <li><a href="https://twitter.com/No_CashFlow" target="_blank" rel="noopener">Twitter / X</a></li>
+      <li><a href="https://www.linkedin.com/in/orkunbicen/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="/feed-tr.xml">RSS</a></li>
+      <li><a href="mailto:orkun@nocashflow.net">E-posta</a></li>
+    </ul></div>
+  </div>
+  <div class="wm rv" aria-hidden="true"><span style="--i:0">N</span><span style="--i:1">O</span><span style="--i:2" class=s>/</span><span style="--i:3">C</span><span style="--i:4">A</span><span style="--i:5">S</span><span style="--i:6">H</span><span style="--i:7">F</span><span style="--i:8">L</span><span style="--i:9">O</span><span style="--i:10">W</span></div>
+  <div class="foot mono">
+    <span>© <span data-year>2026</span> NoCashFlow.net · Barcelona · Yalnızca bilgi amaçlıdır, yatırım tavsiyesi değildir. Kişisel ve bağımsız bir projedir, hiçbir işverenle bağlantısı yoktur.</span>
+    <span><a href="/tr/privacy.html">Gizlilik</a> · <a href="/tr/legal.html">Yasal Bildirim</a> · <a href="/tr/disclaimer.html">Feragatname</a></span>
+  </div>
+</footer>
+
+<script src="/app.js?v=lq13"></script>
+<script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','eurusd'] });</script>
+<script src="/lab.js?v=1"></script>
+<script>document.querySelectorAll('[data-set-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('ncf_lang',a.getAttribute('data-set-lang'));}catch(e){}});});</script>
+<script src="/liquid.js?v=13"></script>
+</body>
+</html>

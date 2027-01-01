@@ -31,7 +31,7 @@
 <meta name="theme-color" content="#ECEAE3"/>
 <script>(function(){var d=document.documentElement;try{var q=new URLSearchParams(location.search).get('theme');if(q==='dark'||q==='light'){try{localStorage.setItem('ncf_theme',q);}catch(e){}}var t=null;try{t=localStorage.getItem('ncf_theme');}catch(e){}if(!t){var h=new Date().getHours();t=(h>=21||h<7)?'dark':'light';}if(t==='dark')d.setAttribute('data-theme','dark');}catch(e){}})();</script>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="/liquid.css?v=12"/>
+<link rel="stylesheet" href="/liquid.css?v=13"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "NoCashFlow", "url": "https://nocashflow.net", "inLanguage": "tr", "publisher": {"@type": "Organization", "name": "NoCashFlow", "url": "https://nocashflow.net"}}</script>
 <link rel="stylesheet" href="/finance-eng.css?v=mx1"/>
 <script>(function(){try{var q=new URLSearchParams(location.search).get('lang');if(q==='en'){try{localStorage.setItem('ncf_lang','en');}catch(e){}location.replace('/');return;}if(q==='tr'){try{localStorage.setItem('ncf_lang','tr');}catch(e){}return;}var p=null;try{p=localStorage.getItem('ncf_lang');}catch(e){}if(p==='en'){location.replace('/');return;}}catch(e){}})();</script>
@@ -78,13 +78,13 @@
 
 <div class="lq-tape mono" role="region" aria-label="Piyasa panosu">
   <span class="lq-tape-k"><b class="dot"></b>Piyasa panosu</span>
-  <span class="lq-tape-i"><b>S&amp;P 500</b><span data-px="spx">7.431</span><span class="c up" data-chg="spx">+%0,71</span></span>
-  <span class="lq-tape-i"><b>Gold</b><span data-px="gold">$3601</span><span class="c dn" data-chg="gold">-%1,26</span></span>
-  <span class="lq-tape-i"><b>US 10Y</b><span data-px="us10y">%5,02</span><span class="c dn" data-chg="us10y">-%0,20</span></span>
-  <span class="lq-tape-i"><b>DXY</b><span data-px="dxy">106,44</span><span class="c up" data-chg="dxy">+%0,36</span></span>
-  <span class="lq-tape-i"><b>VIX</b><span data-px="vix">16,99</span><span class="c dn" data-chg="vix">+%14,64</span></span>
-  <span class="lq-tape-i"><b>Brent</b><span data-px="brent">$88,8</span><span class="c dn" data-chg="brent">-%2,21</span></span>
-  <span class="lq-tape-i"><b>EUR/USD</b><span data-px="eurusd">1,0676</span><span class="c up" data-chg="eurusd">+%0,01</span></span>
+  <span class="lq-tape-i"><b>S&amp;P 500</b><span data-px="spx">7.266</span><span class="c dn" data-chg="spx">-%0,90</span></span>
+  <span class="lq-tape-i"><b>Gold</b><span data-px="gold">$3597</span><span class="c up" data-chg="gold">+%1,79</span></span>
+  <span class="lq-tape-i"><b>US 10Y</b><span data-px="us10y">%5,20</span><span class="c up" data-chg="us10y">+%2,85</span></span>
+  <span class="lq-tape-i"><b>DXY</b><span data-px="dxy">107,44</span><span class="c up" data-chg="dxy">+%0,41</span></span>
+  <span class="lq-tape-i"><b>VIX</b><span data-px="vix">17,69</span><span class="c dn" data-chg="vix">+%5,17</span></span>
+  <span class="lq-tape-i"><b>Brent</b><span data-px="brent">$90,3</span><span class="c up" data-chg="brent">+%3,79</span></span>
+  <span class="lq-tape-i"><b>EUR/USD</b><span data-px="eurusd">1,0552</span><span class="c dn" data-chg="eurusd">-%0,43</span></span>
 </div>
 
 <section class="fe-page">
@@ -136,6 +136,14 @@
     <div class="ihead"><h2>Yazı Dizini</h2></div>
 
     <article class="fe-entry">
+      <a class="fe-link" href="/tr/laboratuvar.html">
+        <span class="fe-cat">Etkileşimli · 1 Oca 2027</span>
+        <h3>Rakam Laboratuvarı<span class="en">elinle oynayabileceğin dört küçük model</span></h3>
+        <p>Elektriği beklemenin faturası, bütçe farkını kimin yarattığı ve data center’da paranın gittiği yer. İndirilebilir Excel modeliyle.</p>
+      </a>
+    </article>
+
+    <article class="fe-entry">
       <a class="fe-link" href="/tr/finance-engineering/sifir-uydurma-veri.html">
         <span class="fe-cat">Teardown · 9 Ağu 2026</span>
         <h3>Sıfır Uydurma Veri — Kendi Yazdıklarım Hariç<span class="en">Zero Fabricated Data — Except the Ones I Wrote Myself</span></h3>
@@ -170,15 +178,16 @@
 
   <!-- ARAÇ RADARI -->
   <div class="fe-radar">
-    <h2><svg class="fe-sweep" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><line class="arm" x1="10" y1="10" x2="10" y2="2.5"/></svg>Araç Radarı — Haziran 2026</h2>
+    <h2><svg class="fe-sweep" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><line class="arm" x1="10" y1="10" x2="10" y2="2.5"/></svg>Araç Radarı — Ocak 2027</h2>
     <p class="sub">Finans, üretken AI'nin bir sonraki sahnesi. Aşağısı vendor-nötr bir çerçeve: her oyuncunun finansta nereye oturduğu.</p>
     <table class="fe-board">
       <thead><tr><th>Oyuncu</th><th>Finans tarafı ne sunuyor</th><th>Nerede güçlü</th></tr></thead>
       <tbody>
-        <tr><td>Claude<span class="meta">Anthropic</span></td><td>Claude for Financial Services: 10 hazır finans ajan template'i (pitchbook, KYC, month-end close), MS365 add-in'leri (Excel/PPT/Word), Moody's native MCP app.</td><td>Ajan mimarisi (skill/connector/subagent), uzun belge + model işleri, denetlenebilirlik. Vals AI Finance Agent benchmark'ında lider.</td></tr>
-        <tr><td>Gemini Enterprise<span class="meta">Google</span></td><td>Agent Garden'da financial analysis template'leri, Gemini in Sheets, partner ajanları (Kensho/S&amp;P, AutoCIO, Obin, Genpact).</td><td>Workspace/Sheets içi düşük sürtünme, büyük doküman özetleme, governance ve ekosistem entegrasyonu.</td></tr>
-        <tr><td>OpenAI<span class="meta">Workspace agents</span></td><td>Token-bazlı workspace ajanları, hızlı prototipleme, temiz API.</td><td>Müşteri-yüzlü akışlar, hızlı pilot, karmaşık finansal modellemede güçlü.</td></tr>
-        <tr><td>Uzman ajanlar<span class="meta">Niş</span></td><td>Kensho/S&amp;P data retrieval, AutoCIO portföy, Obin private markets, Moody's kredi/risk.</td><td>Veri-yakın, tek bir dikey işi derin yapan; genel modeli connector ile besleyen katman.</td></tr>
+        <tr><td>Claude<span class="meta">Anthropic</span></td><td>Mayıs 2026’dan beri on hazır finans ajanı şablonu: ay sonu kapanışı, defter mutabakatı ve tablo kontrolü dahil. Excel, PowerPoint ve Word eklentileri. <a href="https://www.anthropic.com/news/finance-agents" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Kaynak</a></td><td>Çok adımlı ajan işleri. Claude Fable 5.2, Finance Agent v2.1 testinde %69,5 ile birinci (11 Aralık 2026). <a href="https://www.vals.ai/content/best-ai-for-finance" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Vals AI</a></td></tr>
+        <tr><td>Gemini Enterprise<span class="meta">Google</span></td><td>Gemini Enterprise for Financial Services, 25 Ağustos 2026’da önizleme olarak duyuruldu. 50’den fazla beceriyle gelen bir araştırma ajanı, Workspace ve Microsoft 365 bağlantısı. <a href="https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-for-financial-services" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Kaynak</a></td><td>Genişlik. Gemini 4 Neon, üç testi birleştiren Vals Finance Index’te (ajan, Excel modelleme, vergi) %68,3 ile birinci (12 Aralık 2026). <a href="https://www.vals.ai/content/best-ai-for-finance" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Vals AI</a></td></tr>
+        <tr><td>ChatGPT<span class="meta">OpenAI</span></td><td>Excel ve Google Sheets içinde ChatGPT, Mayıs 2026’dan beri bütün planlarda. Modelleri normal formüllerle kuruyor ve güncelliyor. <a href="https://openai.com/index/chatgpt-for-excel/" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Kaynak</a></td><td>Başlaması kolay: ekibin zaten açık olan tablosunda çalışıyor.</td></tr>
+        <tr><td>Microsoft 365 Copilot<span class="meta">Microsoft</span></td><td>Excel’de muhasebe özellikleri, 13 Kasım 2026’dan itibaren yayılıyor: mutabakat, yevmiye taslağı, sapma analizi ve isteğe bağlı denetim izi. <a href="https://mc.merill.net/message/MC1536053" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Kaynak</a></td><td>Şirket zaten Copilot ödüyorsa, controller’ın aylık işine en yakın olanı.</td></tr>
+        <tr><td>Uzman ajanlar<span class="meta">Niş</span></td><td>S&amp;P Global, Moody’s, FactSet gibi veri sağlayıcılar, çoğuna connector ile ulaşılıyor.</td><td>Lisanslı veri. Genel modeli izi sürülebilen rakamlarla besliyorlar.</td></tr>
       </tbody>
     </table>
     <div class="fe-note"><b>Çapraz kesen kural:</b> Hiçbir ciddi finans ajanı işlem yürütmez, kayıt defterine yazmaz. Her çıktı bir taslaktır ve lisanslı bir insanın imzasını ister. MNPI politikası, AICPA/SEC rehberliği ve human-in-the-loop, bu bölümün her yazısında varsayılan zemin.</div>
@@ -199,11 +208,12 @@
   <div class="lq-fgrid">
     <div class="lq-fbrand">
       <p>Bir finansal kontrolörden finance engineering, maliyet ve piyasalar. Kaynaklı veri, uydurma yok.</p>
-      <div class="mood-line"><span class="mood-dot"></span>Bugün piyasa sakin — VIX 17,0.</div>
+      <div class="mood-line"><span class="mood-dot"></span>Bugün piyasa sakin — VIX 17,7.</div>
     </div>
     <div class="lq-fcol"><h2 class="mono">Sayfalar</h2><ul>
       <li><a href="/tr/">Ana Sayfa</a></li>
       <li><a href="/tr/finance-engineering.html">Finance Engineering</a></li>
+      <li><a href="/tr/laboratuvar.html">Rakam Laboratuvarı</a></li>
       <li><a href="/tr/yazilar.html">Yazılar</a></li>
       <li><a href="/tr/macro.html">Makro</a></li>
       <li><a href="/tr/simdi/">Canlı Göstergeler</a></li>
@@ -224,14 +234,14 @@
   </div>
   <div class="wm rv" aria-hidden="true"><span style="--i:0">N</span><span style="--i:1">O</span><span style="--i:2" class=s>/</span><span style="--i:3">C</span><span style="--i:4">A</span><span style="--i:5">S</span><span style="--i:6">H</span><span style="--i:7">F</span><span style="--i:8">L</span><span style="--i:9">O</span><span style="--i:10">W</span></div>
   <div class="foot mono">
-    <span>© <span data-year>2026</span> NoCashFlow.net · Barcelona · Bu site yalnızca bilgilendirme amaçlıdır ve yatırım tavsiyesi içermez.</span>
+    <span>© <span data-year>2026</span> NoCashFlow.net · Barcelona · Yalnızca bilgi amaçlıdır, yatırım tavsiyesi değildir. Kişisel ve bağımsız bir projedir, hiçbir işverenle bağlantısı yoktur.</span>
     <span><a href="/tr/privacy.html">Gizlilik</a> · <a href="/tr/legal.html">Yasal Bildirim</a> · <a href="/tr/disclaimer.html">Feragatname</a></span>
   </div>
 </footer>
 
-<script src="/app.js?v=lq12"></script>
+<script src="/app.js?v=lq13"></script>
 <script>window.NCF.init({ ticker: ['spx','gold','dxy','us10y','vix','brent','eurusd'] });</script>
 <script>document.querySelectorAll('[data-set-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('ncf_lang',a.getAttribute('data-set-lang'));}catch(e){}});});</script>
-<script src="/liquid.js?v=12"></script>
+<script src="/liquid.js?v=13"></script>
 </body>
 </html>

@@ -1,0 +1,38 @@
+{
+ "cekirdek": {
+  "en": "Headline inflation fell 0.4% in June, mostly because gasoline got cheaper. The bigger surprise was core: flat on the month and 2.6% on the year, both below forecasts. If inflation keeps falling while rates stay put, policy gets tighter on its own.",
+  "tr": "Manşet enflasyon Haziran'da %0,4 düştü, çoğu benzinin ucuzlamasından. Asıl sürpriz çekirdekti: aylık sıfır, yıllık %2,6, ikisi de beklentinin altında. Faiz yerinde dururken enflasyon düşerse politika kendiliğinden sıkılaşır."
+ },
+ "enflasyon": {
+  "en": "Rates stayed at 3.50–3.75% in June, but the message got tougher. Headline inflation went from 2.4% in January to 4.2% in May, almost all of it energy. Core moved much less, and that gap is what the July data has to explain.",
+  "tr": "Faiz Haziran'da %3,50–3,75'te kaldı, ama mesaj sertleşti. Manşet enflasyon Ocak'taki %2,4'ten Mayıs'ta %4,2'ye çıktı, neredeyse tamamı enerji. Çekirdek çok daha az oynadı ve Temmuz verisinin açıklaması gereken fark bu."
+ },
+ "warsh": {
+  "en": "The Fed held rates at its June meeting, as expected. The median forecast for 2026 moved from 3.4% to 3.8%, so a cut turned into a possible hike. Forward guidance is gone, so the data now matters more than the Fed's own words.",
+  "tr": "Fed Haziran toplantısında beklendiği gibi faizi sabit tuttu. 2026 medyan tahmini %3,4'ten %3,8'e çıktı, yani indirim beklentisi olası bir artırıma döndü. Yönlendirme dili kalktığı için artık Fed'in sözünden çok veri önemli."
+ },
+ "hormuz": {
+  "en": "Hormuz was declared closed again in June, yet tankers kept moving. The shock did not remove supply so much as move the profit: the US and Russia gained, Gulf exporters behind the strait lost. The cost that stays is in insurance and freight.",
+  "tr": "Hürmüz Haziran'da yeniden kapalı ilan edildi, ama tankerler geçmeye devam etti. Şok arzı yok etmekten çok kârın yerini değiştirdi: ABD ve Rusya kazandı, boğazın arkasındaki Körfez ihracatçıları kaybetti. Kalıcı maliyet sigorta ve navlunda."
+ },
+ "circle": {
+  "en": "Circle earns almost all its revenue from interest on USDC reserves. Coinbase takes half of what is left, and other platforms now want the same deal. USDC can keep growing while Circle's margin shrinks.",
+  "tr": "Circle gelirinin neredeyse tamamını USDC rezervlerinin faizinden kazanıyor. Kalanın yarısını Coinbase alıyor, başka platformlar da artık aynı anlaşmayı istiyor. USDC büyürken Circle'ın marjı daralabilir."
+ },
+ "sifir-uydurma-veri": {
+  "en": "I built a stock research tool where the AI is not allowed to invent numbers, and it didn't. I then found three made-up figures in it, and all three were in code I wrote. The rule protected me from the model, not from myself.",
+  "tr": "AI'ın rakam uyduramadığı bir hisse araştırma aracı kurdum ve AI uydurmadı. Sonra içinde üç uydurma rakam buldum, üçü de benim yazdığım koddaydı. Kural beni modelden koruyordu, kendimden değil."
+ },
+ "veri-yalan-soyleyince": {
+  "en": "My own bulletin was publishing ETF flow figures that came from a random number generator. Nothing crashed, so nobody noticed. The fix was one rule: if the real number is missing, show nothing.",
+  "tr": "Kendi bültenim, rastgele sayı üreticisinden çıkan ETF akış rakamları yayımlıyordu. Hiçbir şey çökmediği için kimse fark etmedi. Çözüm tek bir kuraldı: gerçek rakam yoksa hiçbir şey gösterme."
+ },
+ "finans-ai-manzarasi-2026": {
+  "en": "Choose a finance AI tool by where it fits in your process, not by which model is smartest. In June 2026 the best score on a finance benchmark was about 64%, so a person still has to check the work. Audit trail and data access matter more than the model.",
+  "tr": "Finans için AI aracını en akıllı modele göre değil, sürecinde nereye oturduğuna göre seç. Haziran 2026'da bir finans testindeki en iyi puan %64 civarındaydı, yani işi hâlâ bir insanın kontrol etmesi gerekiyor. Denetlenebilirlik ve veri erişimi modelden daha önemli."
+ },
+ "mesele-hiz-degildi": {
+  "en": "Pulling a ratio fast is easy. Knowing what to compare it with is the hard part: the same P/E can be cheap in one sector and expensive in another. The tool can suggest a peer group, but a person has to own that choice.",
+  "tr": "Bir oranı hızlı çekmek kolay. Zor olan onu neyle kıyaslayacağını bilmek: aynı F/K bir sektörde ucuz, diğerinde pahalı olabilir. Araç emsal grubu önerebilir, ama o seçimin sahibi bir insan olmalı."
+ }
+}

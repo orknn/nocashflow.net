@@ -857,3 +857,7 @@ a.pn-card:hover .pn-k{color:var(--hot)}
 .lq .with-aside>*{min-width:0}                       /* long <pre> lines scroll inside, never widen the page */
 .lq .section-header+p.prose{margin-top:14px}
 html[data-theme="dark"] body.lq:not(.fe-matrix) pre.embed-code{--ink:#08090B;--bone:#ECEAE3}
+
+/* three-sentence summary at the top of longer pieces */
+.lq .in-short{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;margin:0 0 2em}
+.lq .in-short .k{font:400 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--hot);margin:0 0 8px}

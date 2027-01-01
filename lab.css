@@ -1,0 +1,47 @@
+/* Numbers Lab: small interactive models. Uses the Liquid tokens, no new colours. */
+.lab{padding:0 var(--gut) clamp(40px,7vh,90px)}
+.lab-c{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);padding:clamp(36px,7vh,76px) 0;border-top:1px solid var(--line);scroll-margin-top:90px}
+.lab-t .mono{color:var(--mute)}
+.lab-t h2{font-weight:400;font-size:clamp(1.9rem,3.4vw,3rem);line-height:1.02;letter-spacing:-.045em;margin:.45em 0 .5em;text-wrap:balance}
+.lab-t p{max-width:44ch;font-size:1.06rem;line-height:1.55;color:var(--ink)}
+.lab-dl{margin-top:1.5em;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.lab-dl span{font-size:.92rem;color:var(--mute)}
+.lab-b{min-width:0}
+.lab-r{display:grid;grid-template-columns:minmax(110px,170px) minmax(0,1fr) 92px;gap:16px;align-items:center;min-height:44px;font-size:1rem}
+.lab-r output{text-align:right;font:500 14px var(--mono);font-variant-numeric:tabular-nums}
+.lab-r input{width:100%;height:28px;accent-color:var(--hot);cursor:pointer}
+.lab-r input:focus-visible,.lab-tm button:focus-visible,.lab-how summary:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.lab-big{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin:22px 0 10px}
+.lab-big b{font-weight:400;font-size:clamp(3.4rem,8vw,6.4rem);line-height:.95;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.lab-big.sm b{font-size:clamp(2.2rem,4.4vw,3.4rem)}
+.lab-big span{font-size:1.05rem;color:var(--mute)}
+.lab-sm{display:flex;flex-wrap:wrap;gap:6px 26px;color:var(--mute);text-transform:none}
+.lab-sm b{color:var(--ink);font-weight:500}
+.lab-how{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
+.lab-how summary{cursor:pointer;font:500 14.5px var(--sans);min-height:30px}
+.lab-how p{margin-top:8px;font-size:.96rem;line-height:1.6;color:var(--mute);max-width:66ch}
+.lab-how a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--hot);text-underline-offset:3px;white-space:normal}
+.lab-wf{width:100%;height:auto;display:block;margin-bottom:12px}
+.lab-wf rect{transition:y .6s var(--ease),height .6s var(--ease)}
+.lab-wf text{font:500 15px var(--sans);fill:var(--ink)}.lab-wf .x{font-weight:400;font-size:14px;fill:var(--mute)}
+.lab-wf .base{fill:var(--mute)}.lab-wf .bad{fill:var(--hot)}.lab-wf .good{fill:var(--up)}
+.lab-wf line{stroke:var(--mute);stroke-width:1;stroke-dasharray:3 4}.lab-wf .ax{stroke-dasharray:none}
+.lab-wf.pre rect{height:0!important}
+.lab-bars{display:grid;gap:12px;margin:20px 0 22px}
+.lab-bars>div{display:grid;grid-template-columns:minmax(80px,120px) minmax(0,1fr) 48px;gap:14px;align-items:center;font-size:.98rem}
+.lab-bars i{height:18px;background:var(--line);border-radius:3px;overflow:hidden}
+.lab-bars i b{display:block;height:100%;background:var(--mute);border-radius:3px;transition:width .8s var(--ease)}
+.lab-bars i b.me{background:var(--ink)}.lab-bars i b.hot{background:var(--hot)}
+.lab-bars em{font-style:normal;text-align:right;font-size:13px}
+.lab-msg{min-height:1.6em;margin-top:14px;font-size:1.05rem}
+.lab-tm{position:relative;width:100%;height:clamp(300px,38vw,420px)}
+.lab-tm button{position:absolute;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:12px;border:1px solid var(--bone);border-radius:10px;background:color-mix(in oklab,var(--ink) 9%,var(--bone));color:var(--ink);font:500 14px/1.15 var(--sans);text-align:left;cursor:pointer;overflow:hidden;transition:background .3s,color .3s}
+.lab-tm button small{font:400 12px var(--mono);color:inherit}
+.lab-tm button:hover{background:color-mix(in oklab,var(--ink) 18%,var(--bone))}
+.lab-tm button[aria-pressed="true"]{background:var(--hot);color:#0B0C0F}
+.lab-tm button.t{padding:6px;font-size:12px}.lab-tm button.t small{display:none}
+.lab-note{border-top:1px solid var(--line);padding-top:18px;font-size:.95rem;color:var(--mute);max-width:80ch}
+@media (max-width:860px){.lab-c{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.lab-r{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:6px 0}.lab-r input{grid-column:1/-1;grid-row:2}.lab-tm button{padding:8px;font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){.lab-wf rect,.lab-bars i b,.lab-tm button{transition:none}}
+@media (max-width:520px){.lab-wf text{font-size:22px}.lab-wf .x{font-size:20px}}
