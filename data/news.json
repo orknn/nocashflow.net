@@ -1,68 +1,44 @@
 {
  "_note": "Retrieved stories only. Headline, summary, source and link are copied verbatim from the publisher; this pipeline ranks, it does not write. Zero stories is a valid state — the dashboard then shows its authored empty state rather than filler.",
- "updated": "2027-01-01T14:04:58Z",
+ "updated": "2027-01-02T12:35:35Z",
  "sources": [
-  "livemint.com",
-  "moneycontrol.com",
-  "newser.com",
-  "prokerala.com",
-  "wcti12.com"
+  "english.aawsat.com",
+  "fool.com",
+  "foxbusiness.com"
  ],
- "considered": 114,
+ "considered": 113,
  "stories": [
   {
-   "headline": "US Markets Today : Dow Jones , Nasdaq Futures trade mixed after FOMC meeting minutes ; will Fed hike interest in Jan ?",
+   "headline": "Inflation Tests Central Banks in 2027 as Battle to Tame Prices is Far From Over",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "livemint.com",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-dow-jones-nasdaq-futures-trade-mixed-after-fomc-meeting-minutes-will-fed-hike-interest-in-jan-11798695354411.html",
-   "published": "2026-12-31T06:30:00Z",
-   "score": 4.0
+   "source": "english.aawsat.com",
+   "url": "https://english.aawsat.com/business/5359162-inflation-tests-central-banks-2027-battle-tame-prices-far-over",
+   "published": "2027-01-01T10:45:00Z",
+   "score": 3.0
   },
   {
-   "headline": "US Fed minutes signal further rate hikes",
+   "headline": "Inflation trended higher in 2026 as a price shock hit consumers at the pump",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "prokerala.com",
-   "url": "https://www.prokerala.com/news/articles/a1855586.html",
-   "published": "2026-12-31T07:00:00Z",
-   "score": 4.0
+   "source": "foxbusiness.com",
+   "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher",
+   "published": "2026-12-31T13:30:00Z",
+   "score": 3.0
   },
   {
-   "headline": "Kalyan , Titan , other gold jewellery stocks decline up to 4 % on rate hike concerns",
+   "headline": "Warren Buffett Down Escalator Warning Is Back at 3 . 8 % Inflation",
    "summary": "",
    "category": "rates",
    "importance": "high",
    "assets": [],
-   "source": "moneycontrol.com",
-   "url": "https://www.moneycontrol.com/news/business/markets/kalyan-titan-other-gold-jewellery-stocks-decline-up-to-4-on-rate-hike-concerns-14114448.html",
-   "published": "2026-12-31T07:45:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "Fed Minutes Point to More , Possibly Faster Rate Hikes",
-   "summary": "",
-   "category": "rates",
-   "importance": "high",
-   "assets": [],
-   "source": "newser.com",
-   "url": "https://www.newser.com/story/402520/fed-minutes-point-to-more-possibly-faster-rate-hikes.html",
-   "published": "2026-12-30T22:15:00Z",
-   "score": 4.0
-  },
-  {
-   "headline": "Fed minutes : More rate increases likely ahead in 2027 to tackle stubborn inflation",
-   "summary": "",
-   "category": "rates",
-   "importance": "medium",
-   "assets": [],
-   "source": "wcti12.com",
-   "url": "https://wcti12.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation",
-   "published": "2026-12-30T22:00:00Z",
+   "source": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/31/warren-buffett-s-down-escalator-warning-is-back-at-3-8-inflation/",
+   "published": "2026-12-31T20:00:00Z",
    "score": 3.0
   }
  ]

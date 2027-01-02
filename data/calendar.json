@@ -1,5 +1,5 @@
 {
-  "asof": "2027-01-01T13:29:12Z",
+  "asof": "2027-01-02T12:00:14Z",
   "events": [
     {
       "dt_utc": "2026-12-28 14:30:00",
@@ -21,6 +21,18 @@
       "event": "FOMC Meeting Minutes",
       "country": "US",
       "impact": "high",
+      "prev": "—",
+      "est": "—",
+      "act": "—"
+    },
+    {
+      "dt_utc": "2027-01-02 14:00:00",
+      "cet_date": "2027-01-02",
+      "wd": 5,
+      "time": "15:00",
+      "event": "President Trump Speaks",
+      "country": "US",
+      "impact": "medium",
       "prev": "—",
       "est": "—",
       "act": "—"
